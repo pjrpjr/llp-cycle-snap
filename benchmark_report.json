@@ -1,0 +1,265 @@
+{
+  "generated_at_utc": "2026-12-18T22:23:17.924245+00:00",
+  "watchlists": {
+    "saib_2026_11_count": 625,
+    "saib_2026_11_pdf_sha256": "e709eed482e5d0c77f23a448d13cbd784a5910c103b52d5ff5d885709b984977",
+    "uk_caa_sup_count": 307,
+    "easa_2026008013_trent700": "SJ30820 / SB/RR/T700/1402"
+  },
+  "adsb_fleet_benchmarks": [
+    {
+      "icao24": "344481",
+      "registration": "EC-LXQ",
+      "aircraft_type": "Airbus A320-216SL",
+      "engine_family": "CFM56-5B6",
+      "operator": "Iberia",
+      "year": 2026,
+      "days_sampled": 12,
+      "total_observed_cycles": 58,
+      "total_observed_hours": 103.08,
+      "avg_fc_per_day": 4.83,
+      "avg_fh_per_cycle": 1.78,
+      "est_annual_fc": 1764,
+      "est_annual_fh": 3135
+    },
+    {
+      "icao24": "aae316",
+      "registration": "N800NN",
+      "aircraft_type": "Boeing 737-823/W",
+      "engine_family": "CFM56-7B26",
+      "operator": "American Airlines",
+      "year": 2026,
+      "days_sampled": 9,
+      "total_observed_cycles": 33,
+      "total_observed_hours": 73.08,
+      "avg_fc_per_day": 3.67,
+      "avg_fh_per_cycle": 2.21,
+      "est_annual_fc": 1338,
+      "est_annual_fh": 2964
+    },
+    {
+      "icao24": "4ca56b",
+      "registration": "EI-DWF",
+      "aircraft_type": "Boeing 737-8AS/W",
+      "engine_family": "CFM56-7B26",
+      "operator": "Ryanair",
+      "year": 2026,
+      "days_sampled": 12,
+      "total_observed_cycles": 68,
+      "total_observed_hours": 118.31,
+      "avg_fc_per_day": 5.67,
+      "avg_fh_per_cycle": 1.74,
+      "est_annual_fc": 2068,
+      "est_annual_fh": 3599
+    }
+  ],
+  "pdf_8130_forensics": [
+    {
+      "file": "alaris_18b2.pdf",
+      "bytes": 2781605,
+      "sha256": "830551182897e64ae5e4991e2fdf4c0f9a44be6420f04a56705f6d1723e347f5",
+      "pages": "7",
+      "producer": "Epson Scan 2",
+      "creator": "",
+      "creation_date": "Wed Nov 12 04:15:14 2025 CST",
+      "mod_date": "Wed Nov 12 04:15:14 2025 CST",
+      "eof_markers": 1,
+      "has_acroform": false,
+      "has_digital_sig": false,
+      "fonts_count": 0,
+      "fonts_sample": [],
+      "xmp_modify": [
+        "2025-11-11T15:15:14-05:00"
+      ],
+      "xmp_create": [
+        "2025-11-11T15:15:14-05:00"
+      ],
+      "risk_score": 0,
+      "verdict": "CLEAN_SCAN",
+      "flags": [],
+      "ela": null
+    },
+    {
+      "file": "alaris_2d04.pdf",
+      "bytes": 1082370,
+      "sha256": "d4f6ebad075a11218da8ea4db2174735bba72f219b000f81745b17c6763e12fc",
+      "pages": "3",
+      "producer": "",
+      "creator": "",
+      "creation_date": "Fri Feb 19 21:33:06 2021 CST",
+      "mod_date": "",
+      "eof_markers": 1,
+      "has_acroform": false,
+      "has_digital_sig": false,
+      "fonts_count": 0,
+      "fonts_sample": [],
+      "xmp_modify": [],
+      "xmp_create": [],
+      "risk_score": 0,
+      "verdict": "CLEAN_SCAN",
+      "flags": [],
+      "ela": null
+    },
+    {
+      "file": "alaris_cc66.pdf",
+      "bytes": 1189801,
+      "sha256": "b6e33cd407e9e2cf1c30fc17268af773fa76560540cdeab46ec39eb6f4bea977",
+      "pages": "4",
+      "producer": "",
+      "creator": "",
+      "creation_date": "Tue Apr 23 22:30:37 2024 CST",
+      "mod_date": "",
+      "eof_markers": 1,
+      "has_acroform": false,
+      "has_digital_sig": false,
+      "fonts_count": 0,
+      "fonts_sample": [],
+      "xmp_modify": [],
+      "xmp_create": [],
+      "risk_score": 0,
+      "verdict": "CLEAN_SCAN",
+      "flags": [],
+      "ela": null
+    },
+    {
+      "file": "alaris_fe99.pdf",
+      "bytes": 3309766,
+      "sha256": "a7541f885e5513742798e0e6b16f3278fa08c8133d89a9eeabda44d01efa182b",
+      "pages": "11",
+      "producer": "",
+      "creator": "",
+      "creation_date": "Tue Jan 12 17:58:50 2021 CST",
+      "mod_date": "",
+      "eof_markers": 1,
+      "has_acroform": false,
+      "has_digital_sig": false,
+      "fonts_count": 0,
+      "fonts_sample": [],
+      "xmp_modify": [],
+      "xmp_create": [],
+      "risk_score": 0,
+      "verdict": "CLEAN_SCAN",
+      "flags": [],
+      "ela": null
+    },
+    {
+      "file": "salvex_183038229.pdf",
+      "bytes": 460958,
+      "sha256": "a2db49cd30658abda3ab15a21b27dfff1ad93968d9641f5ad959a65afb808f93",
+      "pages": "1",
+      "producer": "",
+      "creator": "",
+      "creation_date": "",
+      "mod_date": "",
+      "eof_markers": 1,
+      "has_acroform": false,
+      "has_digital_sig": false,
+      "fonts_count": 0,
+      "fonts_sample": [],
+      "xmp_modify": [],
+      "xmp_create": [],
+      "risk_score": 10,
+      "verdict": "LOW_RISK_REVIEW",
+      "flags": [
+        {
+          "code": "STRIPPED_METADATA",
+          "severity": "LOW",
+          "detail": "Producer and CreationDate stripped/blank"
+        }
+      ],
+      "ela": {
+        "error": "No module named 'PIL'"
+      }
+    },
+    {
+      "file": "salvex_183042941.pdf",
+      "bytes": 258705,
+      "sha256": "a46f99212179629c9b64496b4c49921cf75dfb2bf60285b07134cdc788b3a315",
+      "pages": "1",
+      "producer": "iLovePDF",
+      "creator": "",
+      "creation_date": "",
+      "mod_date": "Fri Jul 12 08:53:20 2024 CST",
+      "eof_markers": 1,
+      "has_acroform": false,
+      "has_digital_sig": false,
+      "fonts_count": 0,
+      "fonts_sample": [],
+      "xmp_modify": [],
+      "xmp_create": [],
+      "risk_score": 35,
+      "verdict": "MODERATE_TAMPER_RISK",
+      "flags": [
+        {
+          "code": "EDITING_TOOL_PRODUCER",
+          "severity": "HIGH",
+          "detail": "Producer/Creator matches editing tool(s): ['ilovepdf'] (iLovePDF)"
+        }
+      ],
+      "ela": {
+        "error": "No module named 'PIL'"
+      }
+    }
+  ],
+  "salvex_183062791_sha256": "ec639df931f72d4c98ff71cbf46bed74c6a37d6cf76d23b0d7c41ba111c07bc3",
+  "salvex_183062791_rows": 135,
+  "salvex_183062791_flag_counts": {
+    "MISSING_CERT_NUM": 49,
+    "EXPIRED_ZERO_REM": 2,
+    "CSN_TSN_ANOMALY": 3
+  },
+  "salvex_183062791_key_findings": [
+    {
+      "row": 41,
+      "type": "EXPIRED_ZERO_REM",
+      "pn": "1558M31G03",
+      "sn": "GWNED027",
+      "tsn": 0.0,
+      "csn": 0.0,
+      "rem": 0.0,
+      "tag_date": ""
+    },
+    {
+      "row": 49,
+      "type": "CSN_TSN_ANOMALY",
+      "pn": "1588M89G03",
+      "sn": "GWNTF423",
+      "tsn": 0.0,
+      "csn": 13972.0,
+      "rem": 1628.0,
+      "tag_date": "2012-12-19"
+    },
+    {
+      "row": 51,
+      "type": "EXPIRED_ZERO_REM",
+      "pn": "1588M89G03",
+      "sn": "GWN003VH",
+      "tsn": 30416.0,
+      "csn": 20000.0,
+      "rem": 0.0,
+      "tag_date": ""
+    },
+    {
+      "row": 62,
+      "type": "CSN_TSN_ANOMALY",
+      "pn": "1864M90P06",
+      "sn": "TMTTG016",
+      "tsn": 4866353.0,
+      "csn": 6001.0,
+      "rem": 10499.0,
+      "tag_date": "2024-07-02"
+    },
+    {
+      "row": 103,
+      "type": "CSN_TSN_ANOMALY",
+      "pn": "337-001-802-0",
+      "sn": "BA624301",
+      "tsn": 6118253.0,
+      "csn": 7545.0,
+      "rem": 12455.0,
+      "tag_date": "2024-08-30"
+    }
+  ],
+  "salvex_6_manifests_total_rows_screened": 45140,
+  "salvex_stolen_sn_collisions": 0
+}

@@ -1,0 +1,3757 @@
+{
+  "source": "EASA OC-EASA-2026002221 / FAA SAIB 2026-11 (mirror: letectvo.nsat.sk)",
+  "source_pdf_sha256": "e709eed482e5d0c77f23a448d13cbd784a5910c103b52d5ff5d885709b984977",
+  "count": 625,
+  "parts": [
+    {
+      "pn": "10-631045-2",
+      "sn": "UNJNP661",
+      "denomination": "TFN-26 / TFN-30 IGNITION EXCITERS",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "11-841193-4",
+      "sn": "YP027920-M",
+      "denomination": "OIL/FUEL HEAT EXCHANGER",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1211313-010",
+      "sn": "APMTC868",
+      "denomination": "ACTUATOR VARIABLE STATOR",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "121762-3",
+      "sn": "YG535928-3",
+      "denomination": "MASTER FLEXIBLE SHAFT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "121762-4",
+      "sn": "YG535928-B",
+      "denomination": "FLEXIBLE SHAFT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1358M35G02",
+      "sn": "WDMA6017",
+      "denomination": "SEAL STAT. OUTER HPT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1358M35G02",
+      "sn": "WESC4582",
+      "denomination": "SEAL STAT. OUTER HPT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1361M13P01",
+      "sn": "TEJD5018",
+      "denomination": "SEAL-ROTATING N\u00ba 3 BRG",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1364M91P05",
+      "sn": "FCAT3564",
+      "denomination": "BEARING, ROLLER NO.3",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1386M56P03",
+      "sn": "GWN0R8DD",
+      "denomination": "FRONT SHAFT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1386M56P03",
+      "sn": "GWN0M7AF",
+      "denomination": "FRONT SHAFT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1386M56P03",
+      "sn": "GWN0N1M5",
+      "denomination": "FRONT SHAFT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1386M56P03",
+      "sn": "GWN0RDKR",
+      "denomination": "FRONT SHAFT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1386M56P03",
+      "sn": "GWN0RH88",
+      "denomination": "FRONT SHAFT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "144-183-000-021",
+      "sn": "DJ895453-A",
+      "denomination": "N1 VIBRATION SENSOR",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "144-405-000-033",
+      "sn": "27002",
+      "denomination": "VIBRATION TRASDUCER TRF BEARING No 5",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "144-405-000-033",
+      "sn": "29165",
+      "denomination": "VIBRATION TRASDUCER TRF BEARING No 5",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "144-405-000-033",
+      "sn": "YV192149-T",
+      "denomination": "VIBRATION TRASDUCER TRF BEARING No 5",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "144-405-000-033",
+      "sn": "26808",
+      "denomination": "VIBRATION TRASDUCER TRF BEARING No 5",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "144-405-000-033",
+      "sn": "28207",
+      "denomination": "VIBRATION TRASDUCER TRF BEARING No 5",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1460M52P03",
+      "sn": "FCAG0835",
+      "denomination": "BEARING, BALL THRUST NO.3",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1460M52P03",
+      "sn": "FCAG1219",
+      "denomination": "BEARING, BALL THRUST NO.3",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1460M52P03",
+      "sn": "FCAR8146",
+      "denomination": "BEARING, BALL THRUST NO.3",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1460M52P03",
+      "sn": "FCAR8149",
+      "denomination": "BEARING, BALL THRUST NO.3",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1476M79P02",
+      "sn": "52309",
+      "denomination": "DAMPER FWD SLEEVE",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1476M79P02",
+      "sn": "0748204608",
+      "denomination": "DAMPER FWD SLEEVE",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1476M79P02",
+      "sn": "18-94292/1",
+      "denomination": "DAMPER FWD SLEEVE",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1476M79P03",
+      "sn": "15-76727/1/02",
+      "denomination": "DAMPER FWD SLEEVE",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1498M43P07",
+      "sn": "GWN0MDLH",
+      "denomination": "DISK HPT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1498M43P07",
+      "sn": "GWN0M6R1",
+      "denomination": "DISK HPT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1498M43P07",
+      "sn": "GWN0N3T7",
+      "denomination": "DISK HPT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1558M31G04",
+      "sn": "GWN0A63M",
+      "denomination": "SPOOL STG. 1-2",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1558M31G07",
+      "sn": "GWN0W8A8",
+      "denomination": "SPOOL STG. 1-2",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1558M31G07",
+      "sn": "GWN0R852",
+      "denomination": "SPOOL STG. 1-2",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1558M31G07",
+      "sn": "GWN0M74L",
+      "denomination": "SPOOL STG. 1-2",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1558M31G07",
+      "sn": "GWN0N37F",
+      "denomination": "SPOOL STG. 1-2",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1558M31G07",
+      "sn": "GWN0RJ5E",
+      "denomination": "SPOOL STG. 1-2",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1558M31G07",
+      "sn": "GWN0RJGW",
+      "denomination": "SPOOL STG. 1-2",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1559M40G03",
+      "sn": "FBJM4848",
+      "denomination": "CASE REAR HPC",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1559M40G03",
+      "sn": "CDACTF5P",
+      "denomination": "CASE REAR HPC",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1590M59P01",
+      "sn": "XAEG0567",
+      "denomination": "DISK STG. 3",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1665M98P02",
+      "sn": "MDAKC675",
+      "denomination": "BEARING, BALL THRUST NO.3",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1795M36P02",
+      "sn": "TMT150AA",
+      "denomination": "SEAL ROTATING HPT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1795M36P02",
+      "sn": "TMT6Y604",
+      "denomination": "SEAL ROTATING HPT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1853M10G04",
+      "sn": "PPBHB140",
+      "denomination": "SEAL, STA NO.3 BRG",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1853M10G04",
+      "sn": "CTDAJ180",
+      "denomination": "SEAL, STA NO.3 BRG",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1853M10G04",
+      "sn": "CTDD7NLB",
+      "denomination": "SEAL, STA NO.3 BRG",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1853M10G04",
+      "sn": "CTDJ6954",
+      "denomination": "SEAL, STA NO.3 BRG",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1853M10G04",
+      "sn": "CTDD8MVM",
+      "denomination": "SEAL, STA NO.3 BRG",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1853M10G04",
+      "sn": "PPBMC158",
+      "denomination": "SEAL, STA NO.3 BRG",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1853M10G04",
+      "sn": "CTDAR488",
+      "denomination": "SEAL, STA NO.3 BRG",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1864M90P04",
+      "sn": "TMT1H3E3",
+      "denomination": "REAR SHAFT HPT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1864M90P04",
+      "sn": "TMTA9124",
+      "denomination": "REAR SHAFT HPT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1864M90P04",
+      "sn": "TMTA4289",
+      "denomination": "REAR SHAFT HPT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1864M90P04",
+      "sn": "TMT6P741",
+      "denomination": "REAR SHAFT HPT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1864M90P04",
+      "sn": "TMT7N211",
+      "denomination": "REAR SHAFT HPT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1864M90P04",
+      "sn": "TMT7U678",
+      "denomination": "REAR SHAFT HPT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1864M90P04",
+      "sn": "TMTA5215",
+      "denomination": "REAR SHAFT HPT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1968M44G06",
+      "sn": "FCW15796",
+      "denomination": "LINER-OUTER COMBUSTION",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1968M59G01",
+      "sn": "EGTB8463",
+      "denomination": "OUTER COLW",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1968M64G01",
+      "sn": "GGM92D3N",
+      "denomination": "LINER INNER COMB CHAMBER",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "2002M15P01",
+      "sn": "NCE0416V",
+      "denomination": "RETAINER BLADE HPT REAR",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "2002M15P01",
+      "sn": "NCE6802W",
+      "denomination": "RETAINER BLADE HPT REAR",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "2002M15P01",
+      "sn": "FDU3066C",
+      "denomination": "RETAINER BLADE HPT REAR",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "2048M20G03",
+      "sn": "GWN0M751",
+      "denomination": "SPOOL STG. 4-9",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "2048M20G03",
+      "sn": "GWN0N3TH",
+      "denomination": "SPOOL STG. 4-9",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "2048M20G04",
+      "sn": "GWN10K52",
+      "denomination": "SPOOL STG. 4-9",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "2048M20G04",
+      "sn": "GWN0R8H6",
+      "denomination": "SPOOL STG. 4-9",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "2048M20G04",
+      "sn": "GWN0RJD9",
+      "denomination": "SPOOL STG. 4-9",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "2048M21P03",
+      "sn": "XAEBA284",
+      "denomination": "FRONT SHAFT HPT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "2048M21P03",
+      "sn": "XAER3491",
+      "denomination": "FRONT SHAFT HPT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "2048M21P03",
+      "sn": "XAES8594",
+      "denomination": "FRONT SHAFT HPT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "2048M21P03",
+      "sn": "XAEW4717",
+      "denomination": "FRONT SHAFT HPT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "2086M14G02",
+      "sn": "MDK19CE6",
+      "denomination": "NOZZLE HPT STATOR",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "2116M20P02",
+      "sn": "TMT5CK61",
+      "denomination": "SEAL ROTATING HPT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "2116M20P02",
+      "sn": "TMT5CH02",
+      "denomination": "SEAL ROTATING HPT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "2116M20P02",
+      "sn": "TMT5CS99",
+      "denomination": "SEAL ROTATING HPT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "2116M23P01",
+      "sn": "XAEBC376",
+      "denomination": "DISK STG. 3",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "2116M23P01",
+      "sn": "XAEBS212",
+      "denomination": "DISK STG. 3",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "2116M23P01",
+      "sn": "XAER4528",
+      "denomination": "DISK STG. 3",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "2116M23P01",
+      "sn": "XAET4329",
+      "denomination": "DISK STG. 3",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "2116M25P01",
+      "sn": "GFF5G2WA",
+      "denomination": "SEAL ROTATING CDP",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "2116M25P01",
+      "sn": "GFF5GWCL",
+      "denomination": "SEAL ROTATING CDP",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "2116M25P01",
+      "sn": "GFF5F2WD",
+      "denomination": "SEAL ROTATING CDP",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "2116M25P01",
+      "sn": "GFF5FFLA",
+      "denomination": "SEAL ROTATING CDP",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "2116M25P01",
+      "sn": "GFF5H51D",
+      "denomination": "SEAL ROTATING CDP",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "2256M23G03",
+      "sn": "GGM9CJ32",
+      "denomination": "LINER-INNER COMBUSTION",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "2257M42G01",
+      "sn": "GGM8RF7R",
+      "denomination": "LINER-INNER COMBUSTION",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "238-0808-507",
+      "sn": "SP0000294539/15-6",
+      "denomination": "DRAIN MASTER",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "2410M49P01",
+      "sn": "GWN0R8GH",
+      "denomination": "DISK HPT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "2410M49P01",
+      "sn": "GWN0RJ8G",
+      "denomination": "DISK HPT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "2410M50P02",
+      "sn": "XAECS735",
+      "denomination": "SEAL ROTATING HPT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "2410M50P02",
+      "sn": "TMT5DS44",
+      "denomination": "SEAL ROTATING HPT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "2410M50P02",
+      "sn": "TMT3A245",
+      "denomination": "SEAL ROTATING HPT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "2410M51P01",
+      "sn": "FDU5350G",
+      "denomination": "RETAINER BLADE HPT REAR",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "2410M51P01",
+      "sn": "FDU6035J",
+      "denomination": "RETAINER BLADE HPT REAR",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "301-480-320-0",
+      "sn": "EB106118",
+      "denomination": "BEARING, BALL",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "305-115-306-0",
+      "sn": "EB108892",
+      "denomination": "BEARING, BALL",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "305-115-306-0",
+      "sn": "EB193111",
+      "denomination": "BEARING, BALL",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "305-115-306-0",
+      "sn": "EB193537",
+      "denomination": "BEARING, BALL",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "305-115-306-0",
+      "sn": "EB193539",
+      "denomination": "BEARING, BALL",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "305-115-306-0",
+      "sn": "EB670468",
+      "denomination": "BEARING, BALL",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "305-355-718-0",
+      "sn": "DN080848",
+      "denomination": "BEARING, 4-RLR",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "305-355-718-0",
+      "sn": "DC897938-M",
+      "denomination": "BEARING, 4-RLR",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "305-355-718-0",
+      "sn": "DN080849",
+      "denomination": "BEARING, 4-RLR",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "305-355-718-0",
+      "sn": "DC551690-8",
+      "denomination": "BEARING, 4-RLR",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "305-355-718-0",
+      "sn": "DE370086-6",
+      "denomination": "BEARING, 4-RLR",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "305-355-718-0",
+      "sn": "DE945899",
+      "denomination": "BEARING, 4-RLR",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "305-355-718-0",
+      "sn": "DY726943",
+      "denomination": "BEARING, 4-RLR",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "305-355-720-0",
+      "sn": "RR17472",
+      "denomination": "BEARING, 4-RLR",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "3282970-4",
+      "sn": "YG091034-E",
+      "denomination": "VBV STOP MECHANISM",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "3282970-4",
+      "sn": "YG092783-5",
+      "denomination": "VBV STOP MECHANISM",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "3282970-4",
+      "sn": "YG093241-W",
+      "denomination": "VBV STOP MECHANISM",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "3282970-4",
+      "sn": "YG091215-C",
+      "denomination": "VBV STOP MECHANISM",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "3282970-4",
+      "sn": "YG092589-1",
+      "denomination": "VBV STOP MECHANISM",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "3282970-4",
+      "sn": "YG093865-H",
+      "denomination": "VBV STOP MECHANISM",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "3282970-4",
+      "sn": "YG094246-8",
+      "denomination": "VBV STOP MECHANISM",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "3282970-4",
+      "sn": "EM609107-1",
+      "denomination": "VBV STOP MECHANISM",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "3282970-4",
+      "sn": "EM610122-P",
+      "denomination": "VBV STOP MECHANISM",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "329695-5",
+      "sn": "WCP0081J",
+      "denomination": "HIGH PRESSURE TURBINE CLEARANCE VALVE",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "335-352-303-0",
+      "sn": "DK254482",
+      "denomination": "BEARING, 4-RLR",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "335-352-303-0",
+      "sn": "DE833240",
+      "denomination": "BEARING, 4-RLR",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "335-352-303-0",
+      "sn": "DK254128",
+      "denomination": "BEARING, 4-RLR",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "336-001-804-0",
+      "sn": "PA959818",
+      "denomination": "DISK-LPT STG 1",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "336-001-909-0",
+      "sn": "PA924695",
+      "denomination": "DISK-LPT STG 2",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "336-002-006-0",
+      "sn": "PA953179",
+      "denomination": "DISK-LPT STG 3",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "336-002-105-0",
+      "sn": "PA924213",
+      "denomination": "DISK-LPT STG 4",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "336-009-801-0",
+      "sn": "DH980660",
+      "denomination": "SEAL-ROTATING OIL N\u00ba 4 BRG",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "336-009-801-0",
+      "sn": "DF822946",
+      "denomination": "SEAL-ROTATING OIL N\u00ba 4 BRG",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "336-013-101-0",
+      "sn": "DH979734",
+      "denomination": "RING-SUPPORT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "336-024-708-0",
+      "sn": "DB853875",
+      "denomination": "COVER ASSY, OIL INLET",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "336-026-302-0",
+      "sn": "DH706339",
+      "denomination": "SEAL-SUPPORT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "337-108-520-0",
+      "sn": "DA472305",
+      "denomination": "SEPARATOR-AIR OIL",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "337-108-551-0",
+      "sn": "DB685180",
+      "denomination": "SEPARATOR-AIR OIL",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "337-108-551-0",
+      "sn": "DB067915",
+      "denomination": "SEPARATOR-AIR OIL",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "337-108-551-0",
+      "sn": "DB683580-6",
+      "denomination": "SEPARATOR-AIR OIL",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "337-108-551-0",
+      "sn": "DB679068-2",
+      "denomination": "SEPARATOR-AIR OIL",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "337-108-551-0",
+      "sn": "DB679914-Y",
+      "denomination": "SEPARATOR-AIR OIL",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "337-108-551-0",
+      "sn": "DD980327-2",
+      "denomination": "SEPARATOR-AIR OIL",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "337-108-551-0",
+      "sn": "DB684008",
+      "denomination": "SEPARATOR-AIR OIL",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "337-108-551-0",
+      "sn": "DD024186-T",
+      "denomination": "SEPARATOR-AIR OIL",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-001-504-0",
+      "sn": "BB089135",
+      "denomination": "FAN DISK",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-001-906-0",
+      "sn": "BC224265",
+      "denomination": "BOOSTER SPOOL",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-001-906-0",
+      "sn": "DC095521",
+      "denomination": "BOOSTER SPOOL",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-002-114-0",
+      "sn": "BC016437",
+      "denomination": "BLADE-FAN ROTOR STG1",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-002-114-0",
+      "sn": "BC175539",
+      "denomination": "BLADE-FAN ROTOR STG1",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-002-114-0",
+      "sn": "BC317648",
+      "denomination": "BLADE-FAN ROTOR STG1",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-002-114-0",
+      "sn": "PA009394",
+      "denomination": "BLADE-FAN ROTOR STG1",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-002-114-0",
+      "sn": "DC566463",
+      "denomination": "BLADE-FAN ROTOR STG1",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-002-114-0",
+      "sn": "DD113951",
+      "denomination": "BLADE-FAN ROTOR STG1",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-002-114-0",
+      "sn": "DJ269389",
+      "denomination": "BLADE-FAN ROTOR STG1",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-002-114-0",
+      "sn": "DJ277402",
+      "denomination": "BLADE-FAN ROTOR STG1",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-002-114-0",
+      "sn": "PA289172",
+      "denomination": "BLADE-FAN ROTOR STG1",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-002-114-0",
+      "sn": "PA299585",
+      "denomination": "BLADE-FAN ROTOR STG1",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-002-114-0",
+      "sn": "PA494120",
+      "denomination": "BLADE-FAN ROTOR STG1",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-002-114-0",
+      "sn": "PA497834",
+      "denomination": "BLADE-FAN ROTOR STG1",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-002-114-0",
+      "sn": "PA515046",
+      "denomination": "BLADE-FAN ROTOR STG1",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-002-114-0",
+      "sn": "PA537600",
+      "denomination": "BLADE-FAN ROTOR STG1",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-003-106-0",
+      "sn": "LA020562",
+      "denomination": "VANE ASSY FAN BSTR STG 1",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-003-106-0",
+      "sn": "PC072443",
+      "denomination": "VANE ASSY FAN BSTR STG 1",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-003-205-0",
+      "sn": "MA240161",
+      "denomination": "VANE-ASSY BOOSTER STG2",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-003-509-0",
+      "sn": "LA088791",
+      "denomination": "VANE ASSY BOOSTER STG5",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-010-005-0",
+      "sn": "PA830819",
+      "denomination": "LPT SHAFT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-010-005-0",
+      "sn": "BB576758",
+      "denomination": "LPT SHAFT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-010-005-0",
+      "sn": "PA896328",
+      "denomination": "LPT SHAFT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-010-005-0",
+      "sn": "DH950422",
+      "denomination": "LPT SHAFT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-010-005-0",
+      "sn": "PA955473",
+      "denomination": "LPT SHAFT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-010-601-0",
+      "sn": "DE802632",
+      "denomination": "FAN SHAFT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-010-601-0",
+      "sn": "DB687903",
+      "denomination": "FAN SHAFT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-063-704-0",
+      "sn": "MA100712",
+      "denomination": "SEAL, STA BRG 1",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-063-704-0",
+      "sn": "MA132098-N",
+      "denomination": "SEAL, STA BRG 1",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-063-704-0",
+      "sn": "MA100398",
+      "denomination": "SEAL, STA BRG 1",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-063-704-0",
+      "sn": "MA182274",
+      "denomination": "SEAL, STA BRG 1",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-063-705-0",
+      "sn": "MA446165",
+      "denomination": "SEAL, STA BRG 1",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-063-705-0",
+      "sn": "MA307462",
+      "denomination": "SEAL, STA BRG 1",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-063-705-0",
+      "sn": "MA204202",
+      "denomination": "SEAL, STA BRG 1",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-063-705-0",
+      "sn": "MA192773",
+      "denomination": "SEAL, STA BRG 1",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-063-705-0",
+      "sn": "MA256372-7",
+      "denomination": "SEAL, STA BRG 1",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-063-705-0",
+      "sn": "MA232807",
+      "denomination": "SEAL, STA BRG 1",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-063-705-0",
+      "sn": "MA257975",
+      "denomination": "SEAL, STA BRG 1",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-063-705-0",
+      "sn": "MA232519",
+      "denomination": "SEAL, STA BRG 1",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-102-912-0",
+      "sn": "LA081337",
+      "denomination": "FRAME ASSY-LPT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-108-608-0",
+      "sn": "DA906094",
+      "denomination": "NOZZLE SEGMENT-LPT STG 1",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-108-608-0",
+      "sn": "DA909771",
+      "denomination": "NOZZLE SEGMENT-LPT STG 1",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-108-608-0",
+      "sn": "DP310902",
+      "denomination": "NOZZLE SEGMENT-LPT STG 1",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-108-608-0",
+      "sn": "DA903565",
+      "denomination": "NOZZLE SEGMENT-LPT STG 1",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-108-608-0",
+      "sn": "DP307046-2",
+      "denomination": "NOZZLE SEGMENT-LPT STG 1",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-108-608-0",
+      "sn": "DP309169",
+      "denomination": "NOZZLE SEGMENT-LPT STG 1",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-108-708-0",
+      "sn": "BA98631A",
+      "denomination": "NOZZLE SEGMENT-LPT STG 1",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-108-708-0",
+      "sn": "BB74421B",
+      "denomination": "NOZZLE SEGMENT-LPT STG 1",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-111-003-0",
+      "sn": "DC414071",
+      "denomination": "FLANGE-FRONT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-111-202-0",
+      "sn": "53325",
+      "denomination": "FLANGE-INTMD",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-117-407-0",
+      "sn": "DE449592",
+      "denomination": "LPT CASE ASSY",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "338-180-401-0",
+      "sn": "08W34",
+      "denomination": "TUBE-VENT REAR",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "340-027-507-0",
+      "sn": "08W18",
+      "denomination": "MANIFOLD-CLG RIGHT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "340-027-557-0",
+      "sn": "F697461:314",
+      "denomination": "MANIFOLD-CLG LEFT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "340-167-902-0",
+      "sn": "DH451931",
+      "denomination": "BEARING, 4-RLR",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "340-301-702-0",
+      "sn": "DH705970",
+      "denomination": "LPT ROTOR SUPPORT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "340-301-702-0",
+      "sn": "DH707224",
+      "denomination": "LPT ROTOR SUPPORT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "3505582-65",
+      "sn": "YG336717-7C",
+      "denomination": "AIR TURBINE ENGINE STARTER",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "41SG381-1",
+      "sn": "N037108",
+      "denomination": "OIL PRESSURE TRANSMITTER (PRESSURE TRANSDUCER)",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "41SG381-1",
+      "sn": "J048381",
+      "denomination": "OIL PRESSURE TRANSMITTER (PRESSURE TRANSDUCER)",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "41SG381-1",
+      "sn": "M010622",
+      "denomination": "OIL PRESSURE TRANSMITTER (PRESSURE TRANSDUCER)",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "5507-910-0",
+      "sn": "YU090859-L",
+      "denomination": "CHIP DETECTOR",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "6237M106B",
+      "sn": "80473",
+      "denomination": "VIBRATION TRASDUCER TRF BEARING N\u00ba 5",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "6237M106B",
+      "sn": "80525",
+      "denomination": "VIBRATION TRASDUCER TRF BEARING N\u00ba 5",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "642-2003-503",
+      "sn": "6072NEI",
+      "denomination": "PIN-ATTA",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "642M2000-1",
+      "sn": "P4560",
+      "denomination": "BEAM, ASSY-FWD ENG MT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "642W9955-501",
+      "sn": "68201805",
+      "denomination": "HARNESS ASSY-CORE FIRE DETECTOR CH A",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "642W9956-501",
+      "sn": "NAS14940",
+      "denomination": "HARNESS ASSY-CORE FIRE DETECTOR CH B",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "6840023E18",
+      "sn": "PCY037P1",
+      "denomination": "FUEL NOZZLE",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "6840023E18",
+      "sn": "PCY037P3",
+      "denomination": "FUEL NOZZLE",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "9043110-16",
+      "sn": "UNKP8361",
+      "denomination": "IGNITION LEAD LEFT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "9043110-16",
+      "sn": "UNJ35379",
+      "denomination": "IGNITION LEAD LEFT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "9043110-16",
+      "sn": "UNK98424",
+      "denomination": "IGNITION LEAD LEFT",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "9072215-1",
+      "sn": "L41644",
+      "denomination": "IGNITER PLUG",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "9072215-1",
+      "sn": "LP7712",
+      "denomination": "IGNITER PLUG",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "9072215-1",
+      "sn": "LHF707",
+      "denomination": "IGNITER PLUG",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "9072215-1",
+      "sn": "CHF707",
+      "denomination": "IGNITER PLUG",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "9339M40G05",
+      "sn": "PPBBGS88",
+      "denomination": "SEAL STATIONARY AIR OIL",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "9339M40G05",
+      "sn": "PPBTC693",
+      "denomination": "SEAL STATIONARY AIR OIL",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "9339M40G05",
+      "sn": "PPBTE585",
+      "denomination": "SEAL STATIONARY AIR OIL",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "9339M40G05",
+      "sn": "PPBCCC68",
+      "denomination": "SEAL STATIONARY AIR OIL",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "9339M40G05",
+      "sn": "PPBLS992",
+      "denomination": "SEAL STATIONARY AIR OIL",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "9339M40G05",
+      "sn": "PPBCLM53",
+      "denomination": "SEAL STATIONARY AIR OIL",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "9339M40G05",
+      "sn": "PPBCMH98",
+      "denomination": "SEAL STATIONARY AIR OIL",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "9339M40G05",
+      "sn": "PPBTE967",
+      "denomination": "SEAL STATIONARY AIR OIL",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "9514M54G05",
+      "sn": "CDAARG4M",
+      "denomination": "DUCT AIR",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "9514M54G05",
+      "sn": "CDAAPFRN",
+      "denomination": "DUCT AIR",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "9514M54G05",
+      "sn": "CDAAR16T",
+      "denomination": "DUCT AIR",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "9531M11G02",
+      "sn": "BOM70221",
+      "denomination": "INNER COWL",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "9541M89P01",
+      "sn": "FCABG317",
+      "denomination": "BEARING, BALL THRUST",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "9541M89P01",
+      "sn": "FCAD2344",
+      "denomination": "BEARING, BALL THRUST",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "9542M67P01",
+      "sn": "ACHA2591",
+      "denomination": "GEAR-BEVEL 47 TOOTH",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "9542M67P01",
+      "sn": "ACHB2156",
+      "denomination": "GEAR-BEVEL 47 TOOTH",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "9542M67P01",
+      "sn": "ACHM1672",
+      "denomination": "GEAR-BEVEL 47 TOOTH",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "9972M31G03",
+      "sn": "ACHE2523",
+      "denomination": "GEAR ASSY-BEVEL 35 TOOTH",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "9972M33P07",
+      "sn": "FCAAD948",
+      "denomination": "BEARING ROLLER CYLINDRICAL",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "9972M46G05",
+      "sn": "WAGBJ876",
+      "denomination": "NUT-LOCKING N\u00ba 3 BRG",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "9972M46G05",
+      "sn": "FFNBK971",
+      "denomination": "NUT-LOCKING N\u00ba 3 BRG",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "9972M46G05",
+      "sn": "FFNBY129",
+      "denomination": "NUT-LOCKING N\u00ba 3 BRG",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "9972M46G05",
+      "sn": "TEJK8460",
+      "denomination": "NUT-LOCKING N\u00ba 3 BRG",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "9972M46G05",
+      "sn": "FFNCM914",
+      "denomination": "NUT-LOCKING N\u00ba 3 BRG",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "9972M46G05",
+      "sn": "TEJ68028",
+      "denomination": "NUT-LOCKING N\u00ba 3 BRG",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "9972M46G05",
+      "sn": "TEJD3907",
+      "denomination": "NUT-LOCKING N\u00ba 3 BRG",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "9972M46G05",
+      "sn": "TEJE8273",
+      "denomination": "NUT-LOCKING N\u00ba 3 BRG",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "9972M46G05",
+      "sn": "TEJ82894",
+      "denomination": "NUT-LOCKING N\u00ba 3 BRG",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "9972M46G05",
+      "sn": "WAGBJ874",
+      "denomination": "NUT-LOCKING N\u00ba 3 BRG",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "9972M46G05",
+      "sn": "FFNCL549",
+      "denomination": "NUT-LOCKING N\u00ba 3 BRG",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "9972M46G05",
+      "sn": "FFNCN684",
+      "denomination": "NUT-LOCKING N\u00ba 3 BRG",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "CA170-01",
+      "sn": "YC370544-E",
+      "denomination": "T495 THERMOCOUPLE WIRING HARNESS",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "CA171-01",
+      "sn": "YC380206-1",
+      "denomination": "T495 THERMOCOUPLE WIRING HARNESS",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "CA211-00",
+      "sn": "YC371898-4",
+      "denomination": "T495 THERMOCOUPLE WIRING HARNESS",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "CA211-00",
+      "sn": "YC376905-8",
+      "denomination": "T495 THERMOCOUPLE WIRING HARNESS",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "CH31900-6",
+      "sn": "22050077",
+      "denomination": "IGNITER PLUG",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "CH31900-6",
+      "sn": "23001262",
+      "denomination": "IGNITER PLUG",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "CH31900-6",
+      "sn": "20049310",
+      "denomination": "IGNITER PLUG",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "CH31900-6",
+      "sn": "19067155",
+      "denomination": "IGNITER PLUG",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "CH31900-6",
+      "sn": "19067216",
+      "denomination": "IGNITER PLUG",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "RP216-00",
+      "sn": "YC539779-4",
+      "denomination": "T25 TEMPERATURE SENSOR",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "TC315-02",
+      "sn": "YC008641-LR",
+      "denomination": "T495 THERMOCOUPLE WIRING",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "UL10470",
+      "sn": "271",
+      "denomination": "BRAZO LATERAL",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "UL10470",
+      "sn": "404",
+      "denomination": "BRAZO LATERAL",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "UL15271",
+      "sn": "AN1475",
+      "denomination": "SOPORTE EXTERIOR",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "XX1476M79P03X",
+      "sn": "15-68288/2-2",
+      "denomination": "SLEEVE FORWARD SLEEVE",
+      "engine_model": "CFM56-5B"
+    },
+    {
+      "pn": "1558M31G07",
+      "sn": "GWN0PR0P",
+      "denomination": "SPOOL STG. 1-2",
+      "engine_model": "CFM56-7B"
+    },
+    {
+      "pn": "1795M36P02",
+      "sn": "TMTNM950",
+      "denomination": "SEAL ROTATING HPT",
+      "engine_model": "CFM56-7B"
+    },
+    {
+      "pn": "1853M10G03",
+      "sn": "PPBYP499",
+      "denomination": "No 3 BRG ST Seg",
+      "engine_model": "CFM56-7B"
+    },
+    {
+      "pn": "2410M50P02",
+      "sn": "TMT3AR75",
+      "denomination": "SEAL ROTATING HPT",
+      "engine_model": "CFM56-7B"
+    },
+    {
+      "pn": "2410M50P02",
+      "sn": "TMT5DA06",
+      "denomination": "SEAL ROTATING HPT",
+      "engine_model": "CFM56-7B"
+    },
+    {
+      "pn": "335-192-202-0",
+      "sn": "MC039143",
+      "denomination": "VANE, ASSY-STG 2",
+      "engine_model": "CFM56-7B"
+    },
+    {
+      "pn": "336-001-804-0",
+      "sn": "PA306162",
+      "denomination": "DISK-LPT STG 1",
+      "engine_model": "CFM56-7B"
+    },
+    {
+      "pn": "336-001-909-0",
+      "sn": "PA312734",
+      "denomination": "DISK-LPT STG 2",
+      "engine_model": "CFM56-7B"
+    },
+    {
+      "pn": "336-002-006-0",
+      "sn": "PA273055",
+      "denomination": "DISK-LPT STG 3",
+      "engine_model": "CFM56-7B"
+    },
+    {
+      "pn": "336-002-105-0",
+      "sn": "PA282787",
+      "denomination": "DISK-LPT STG 4",
+      "engine_model": "CFM56-7B"
+    },
+    {
+      "pn": "338-077-502-0",
+      "sn": "PA226776",
+      "denomination": "SUPPORT-RTR LPT",
+      "engine_model": "CFM56-7B"
+    },
+    {
+      "pn": "340-058-302-0",
+      "sn": "PA018260",
+      "denomination": "VANE, ASSY-FAN BSTR STG 3",
+      "engine_model": "CFM56-7B"
+    },
+    {
+      "pn": "340-058-402-0",
+      "sn": "PA018994",
+      "denomination": "VANE, ASSY-STG 4",
+      "engine_model": "CFM56-7B"
+    },
+    {
+      "pn": "340-074-723-0",
+      "sn": "PA290519",
+      "denomination": "SHAFT, LPT",
+      "engine_model": "CFM56-7B"
+    },
+    {
+      "pn": "340-170-301-0",
+      "sn": "1201",
+      "denomination": "TUBE, VENT",
+      "engine_model": "CFM56-7B"
+    },
+    {
+      "pn": "CA243-01",
+      "sn": "YH672609-2",
+      "denomination": "T495 THERMOCOUPLE WIRING HARNESS",
+      "engine_model": "CFM56-7B"
+    },
+    {
+      "pn": "CA244-02",
+      "sn": "DH947610-H",
+      "denomination": "FIRE DETECTION HARNESS",
+      "engine_model": "CFM56-7B"
+    },
+    {
+      "pn": "1018328",
+      "sn": "3CAAB11226",
+      "denomination": "IGNITER PLUG-GAS TURBINE ENGINE",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "1033753",
+      "sn": "3CAAB03579",
+      "denomination": "IGNITER PLUG-GAS",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "1033753",
+      "sn": "3CAAT01084",
+      "denomination": "IGNITER PLUG-GAS",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "1033753",
+      "sn": "3CAAT02926",
+      "denomination": "IGNITER PLUG-GAS",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "1033753",
+      "sn": "3CAAT02988",
+      "denomination": "IGNITER PLUG-GAS",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "1033753",
+      "sn": "3CAAT03407",
+      "denomination": "IGNITER PLUG-GAS",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "1033753",
+      "sn": "3CAAT03411",
+      "denomination": "IGNITER PLUG-GAS",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "1033753",
+      "sn": "3CAAT07741",
+      "denomination": "IGNITER PLUG-GAS",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "1033753",
+      "sn": "3CAAT07742",
+      "denomination": "IGNITER PLUG-GAS",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "1033753",
+      "sn": "3CAAT13562",
+      "denomination": "IGNITER PLUG-GAS",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "1033753",
+      "sn": "3CAAT13563",
+      "denomination": "IGNITER PLUG-GAS",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "1033753",
+      "sn": "8CAAB09915",
+      "denomination": "IGNITER PLUG-GAS",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5309257",
+      "sn": "LAAAAN2002",
+      "denomination": "BEARING - NO. 3 BALL",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5309262",
+      "sn": "LCWKAH7112",
+      "denomination": "BEARING - BALL, ANNULAR, FLANGED",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5311239",
+      "sn": "LAEDAW2833",
+      "denomination": "SEAT - NO. 1 BEARING SEAL",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5316828",
+      "sn": "LLDGAJ8436",
+      "denomination": "SEAT - NO. 4 BEARING SEAL, FRONT",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5316828",
+      "sn": "LLDGAJ8647",
+      "denomination": "SEAT - NO. 4 BEARING SEAL, FRONT",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5316828",
+      "sn": "LLDGAM6360",
+      "denomination": "SEAT - NO. 4 BEARING SEAL, FRONT",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5316828",
+      "sn": "LLDGAP8177",
+      "denomination": "SEAT - NO. 4 BEARING SEAL, FRONT",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5319625",
+      "sn": "LBDUA43401",
+      "denomination": "BEARING SEAL SEAT",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5319625",
+      "sn": "LBDUAW0785",
+      "denomination": "BEARING SEAL SEAT",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5319625",
+      "sn": "LBDUAW1104",
+      "denomination": "BEARING SEAL SEAT",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5319625",
+      "sn": "LBDUAW1346",
+      "denomination": "BEARING SEAL SEAT",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5319625",
+      "sn": "LBDUAW1393",
+      "denomination": "BEARING SEAL SEAT",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5319625",
+      "sn": "LBDUBL1819",
+      "denomination": "BEARING SEAL SEAT",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5321991",
+      "sn": "0A2XMD",
+      "denomination": "SHIELD - HEAT, TIC",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5321991",
+      "sn": "0A6XB7",
+      "denomination": "SHIELD - HEAT, TIC",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5321991",
+      "sn": "0A7L5X",
+      "denomination": "SHIELD - HEAT, TIC",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5322121",
+      "sn": "JB1AEC3431",
+      "denomination": "FAN BLADE ASSEMBLY",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5324005",
+      "sn": "LLDGAL8302",
+      "denomination": "DAMPER - NO. 4 BEARING",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5326847",
+      "sn": "LCWKAM0201",
+      "denomination": "SEAT - NO. 3 BEARING SEAL, FRONT",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5326847",
+      "sn": "LCWKAM0421",
+      "denomination": "SEAT - NO. 3 BEARING SEAL, FRONT",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5326847",
+      "sn": "LCWKAM3354",
+      "denomination": "SEAT - NO. 3 BEARING SEAL, FRONT",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5326847",
+      "sn": "LCWKAM4065",
+      "denomination": "SEAT - NO. 3 BEARING SEAL, FRONT",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5326847",
+      "sn": "LCWKAM7213",
+      "denomination": "SEAT - NO. 3 BEARING SEAL, FRONT",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5326847",
+      "sn": "LCWKAM7310",
+      "denomination": "SEAT - NO. 3 BEARING SEAL, FRONT",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5326847",
+      "sn": "LCWKAM7313",
+      "denomination": "SEAT - NO. 3 BEARING SEAL, FRONT",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5326847",
+      "sn": "LCWKAM8428",
+      "denomination": "SEAT - NO. 3 BEARING SEAL, FRONT",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5326847",
+      "sn": "LCWKAN1401",
+      "denomination": "SEAT - NO. 3 BEARING SEAL, FRONT",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5326847",
+      "sn": "LCWKAN3834",
+      "denomination": "SEAT - NO. 3 BEARING SEAL, FRONT",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5326847",
+      "sn": "LCWKAN4071",
+      "denomination": "SEAT - NO. 3 BEARING SEAL, FRONT",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5327070",
+      "sn": "LCWKAK2396",
+      "denomination": "SEAL - AIR, NO. 3 BEARING, ASSEMBLY",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5327070",
+      "sn": "LCWKAL9868",
+      "denomination": "SEAL - AIR, NO. 3 BEARING, ASSEMBLY",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5327070",
+      "sn": "LCWKAM2467",
+      "denomination": "SEAL - AIR, NO. 3 BEARING, ASSEMBLY",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5327070",
+      "sn": "LCWKAM3854",
+      "denomination": "SEAL - AIR, NO. 3 BEARING, ASSEMBLY",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5327070",
+      "sn": "LCWKAM4132",
+      "denomination": "SEAL - AIR, NO. 3 BEARING, ASSEMBLY",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5327070",
+      "sn": "LCWKAM4133",
+      "denomination": "SEAL - AIR, NO. 3 BEARING, ASSEMBLY",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5327070",
+      "sn": "LCWKAM4909",
+      "denomination": "SEAL - AIR, NO. 3 BEARING, ASSEMBLY",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5327070",
+      "sn": "LCWKAM5049",
+      "denomination": "SEAL - AIR, NO. 3 BEARING, ASSEMBLY",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5327070",
+      "sn": "LCWKAM5207",
+      "denomination": "SEAL - AIR, NO. 3 BEARING, ASSEMBLY",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5327070",
+      "sn": "LCWKAM6408",
+      "denomination": "SEAL - AIR, NO. 3 BEARING, ASSEMBLY",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5327070",
+      "sn": "LCWKAM8743",
+      "denomination": "SEAL - AIR, NO. 3 BEARING, ASSEMBLY",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5327070",
+      "sn": "LCWKAN0017",
+      "denomination": "SEAL - AIR, NO. 3 BEARING, ASSEMBLY",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5327070",
+      "sn": "LCWKAN0275",
+      "denomination": "SEAL - AIR, NO. 3 BEARING, ASSEMBLY",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5327070",
+      "sn": "LCWKAN2497",
+      "denomination": "SEAL - AIR, NO. 3 BEARING, ASSEMBLY",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5327070",
+      "sn": "LCWKAN2628",
+      "denomination": "SEAL - AIR, NO. 3 BEARING, ASSEMBLY",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5327070",
+      "sn": "LCWKAN2736",
+      "denomination": "SEAL - AIR, NO. 3 BEARING, ASSEMBLY",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5327070",
+      "sn": "LCWKAN2891",
+      "denomination": "SEAL - AIR, NO. 3 BEARING, ASSEMBLY",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5327070",
+      "sn": "LCWKAN6436",
+      "denomination": "SEAL - AIR, NO. 3 BEARING, ASSEMBLY",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5327070",
+      "sn": "LCWKAN6438",
+      "denomination": "SEAL - AIR, NO. 3 BEARING, ASSEMBLY",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5327070",
+      "sn": "LCWKAP0891",
+      "denomination": "SEAL - AIR, NO. 3 BEARING, ASSEMBLY",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5327070",
+      "sn": "LCWKAP1671",
+      "denomination": "SEAL - AIR, NO. 3 BEARING, ASSEMBLY",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5327070",
+      "sn": "LCWKAP1672",
+      "denomination": "SEAL - AIR, NO. 3 BEARING, ASSEMBLY",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5327070",
+      "sn": "LCWKAP1685",
+      "denomination": "SEAL - AIR, NO. 3 BEARING, ASSEMBLY",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5327070",
+      "sn": "LCWKAP2478",
+      "denomination": "SEAL - AIR, NO. 3 BEARING, ASSEMBLY",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5327284",
+      "sn": "LCWKAM2161",
+      "denomination": "SEAT - NO. 3 BEARING SEAL, REAR",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5327284",
+      "sn": "LCWKAM2207",
+      "denomination": "SEAT - NO. 3 BEARING SEAL, REAR",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5327284",
+      "sn": "LCWKAM6644",
+      "denomination": "SEAT - NO. 3 BEARING SEAL, REAR",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5327284",
+      "sn": "LCWKAM9392",
+      "denomination": "SEAT - NO. 3 BEARING SEAL, REAR",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5327284",
+      "sn": "LCWKAN4868",
+      "denomination": "SEAT - NO. 3 BEARING SEAL, REAR",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5328436",
+      "sn": "LAEDBF8385",
+      "denomination": "SEAT - NO. 1 BEARING SEAL",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5328436",
+      "sn": "LAEDBG4964",
+      "denomination": "SEAT - NO. 1 BEARING SEAL",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5328438",
+      "sn": "LLDGAL4996",
+      "denomination": "SEAT - SEAL, NO. 4 BEARING, REAR",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5328438",
+      "sn": "LLDGAP8611",
+      "denomination": "SEAT - SEAL, NO. 4 BEARING, REAR",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5328438",
+      "sn": "LLDGAR0519",
+      "denomination": "SEAT - SEAL, NO. 4 BEARING, REAR",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5328438",
+      "sn": "LLDGAS7851",
+      "denomination": "SEAT - SEAL, NO. 4 BEARING, REAR",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5372180",
+      "sn": "1T14045",
+      "denomination": "STRUCTURAL GUIDE VANE ASSEMBLY (SGV)",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5372180",
+      "sn": "1T16798",
+      "denomination": "STRUCTURAL GUIDE VANE ASSEMBLY (SGV)",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "1020892-3",
+      "sn": "LSGCAX9213",
+      "denomination": "PROBE-SPEED NFAN",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "1020903-1",
+      "sn": "3MCAE00290",
+      "denomination": "AFT VIBRATION SENSOR",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "1020923-1",
+      "sn": "LSGCAS7288",
+      "denomination": "BUFFER AIR VALVE",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "1020923-1",
+      "sn": "LSGCAW4824",
+      "denomination": "BUFFER AIR VALVE",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "1020923-1",
+      "sn": "LSGCAW4862",
+      "denomination": "BUFFER AIR VALVE",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "1022311-1",
+      "sn": "LSGCAU1591",
+      "denomination": "VALVE OIL, MAIN GEARBOX CHECK ASSY OF",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G2461",
+      "sn": "LKLBC70505",
+      "denomination": "SLEEVE - HPT, 2 STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G4217",
+      "sn": "LKLBHB8267",
+      "denomination": "SUPPORT SEGMENT - HPT, 1STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G4217",
+      "sn": "LKLBHB8268",
+      "denomination": "SUPPORT SEGMENT - HPT, 1STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G4217",
+      "sn": "LKLBHB8297",
+      "denomination": "SUPPORT SEGMENT - HPT, 1STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G4217",
+      "sn": "LKLBHB8298",
+      "denomination": "SUPPORT SEGMENT - HPT, 1STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G4217",
+      "sn": "LKLBHC4479",
+      "denomination": "SUPPORT SEGMENT - HPT, 1STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G4217",
+      "sn": "LKLBHC4481",
+      "denomination": "SUPPORT SEGMENT - HPT, 1STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G4217",
+      "sn": "LKLBHC4482",
+      "denomination": "SUPPORT SEGMENT - HPT, 1STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G4217",
+      "sn": "LKLBHC4483",
+      "denomination": "SUPPORT SEGMENT - HPT, 1STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G4217",
+      "sn": "LKLBHC4484",
+      "denomination": "SUPPORT SEGMENT - HPT, 1STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G4217",
+      "sn": "LKLBHC4485",
+      "denomination": "SUPPORT SEGMENT - HPT, 1STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G4217",
+      "sn": "LKLBHC4486",
+      "denomination": "SUPPORT SEGMENT - HPT, 1STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G4217",
+      "sn": "LKLBHC4488",
+      "denomination": "SUPPORT SEGMENT - HPT, 1STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G4217",
+      "sn": "LKLBHC4945",
+      "denomination": "SUPPORT SEGMENT - HPT, 1STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G4217",
+      "sn": "LKLBHC4946",
+      "denomination": "SUPPORT SEGMENT - HPT, 1STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G4217",
+      "sn": "LKLBHH1701",
+      "denomination": "SUPPORT SEGMENT - HPT, 1STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G4217",
+      "sn": "LKLBHH1703",
+      "denomination": "SUPPORT SEGMENT - HPT, 1STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G4217",
+      "sn": "LKLBHH1706",
+      "denomination": "SUPPORT SEGMENT - HPT, 1STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G4217",
+      "sn": "LKLBHH1719",
+      "denomination": "SUPPORT SEGMENT - HPT, 1STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G4217",
+      "sn": "LKLBHR2189",
+      "denomination": "SUPPORT SEGMENT - HPT, 1STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G4217",
+      "sn": "LKLBHR2741",
+      "denomination": "SUPPORT SEGMENT - HPT, 1STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G4217",
+      "sn": "LKLBHR2836",
+      "denomination": "SUPPORT SEGMENT - HPT, 1STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G4217",
+      "sn": "LKLBHR2999",
+      "denomination": "SUPPORT SEGMENT - HPT, 1STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G4217",
+      "sn": "LKLBHR8554",
+      "denomination": "SUPPORT SEGMENT - HPT, 1STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G4217",
+      "sn": "LKLBHR8555",
+      "denomination": "SUPPORT SEGMENT - HPT, 1STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G4217",
+      "sn": "LKLBHR8560",
+      "denomination": "SUPPORT SEGMENT - HPT, 1STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G4217",
+      "sn": "LKLBJ17244",
+      "denomination": "SUPPORT SEGMENT - HPT, 1STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G4217",
+      "sn": "LKLBJ17246",
+      "denomination": "SUPPORT SEGMENT - HPT, 1STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G4217",
+      "sn": "LKLBJ17247",
+      "denomination": "SUPPORT SEGMENT - HPT, 1STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G4217",
+      "sn": "LKLBJ17255",
+      "denomination": "SUPPORT SEGMENT - HPT, 1STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G4217",
+      "sn": "LKLBJ21853",
+      "denomination": "SUPPORT SEGMENT - HPT, 1STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G4217",
+      "sn": "LKLBJ21884",
+      "denomination": "SUPPORT SEGMENT - HPT, 1STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G4217",
+      "sn": "LKLBJ21887",
+      "denomination": "SUPPORT SEGMENT - HPT, 1STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G4217",
+      "sn": "LKLBJ21891",
+      "denomination": "SUPPORT SEGMENT - HPT, 1STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G4276-01",
+      "sn": "LENCA88981",
+      "denomination": "SEAL - HPC, 7 STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G4407",
+      "sn": "LENCA69868",
+      "denomination": "ROTOR-HPC 7TH STAGE",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G5126",
+      "sn": "LENCA58157",
+      "denomination": "SEAL - RING, HPC",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G5801",
+      "sn": "LENCA61103",
+      "denomination": "HUB - HPC, FRONT",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G5801",
+      "sn": "LENCA62253",
+      "denomination": "HUB - HPC, FRONT",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G5801",
+      "sn": "LENCAT0364",
+      "denomination": "HUB - HPC, FRONT",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G6090",
+      "sn": "LENCA39437",
+      "denomination": "SEAL - RING, HPC",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G6090",
+      "sn": "LENCA86927",
+      "denomination": "SEAL - RING, HPC",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G6090",
+      "sn": "LENCA88234",
+      "denomination": "SEAL - RING, HPC",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G6090",
+      "sn": "LENCA92462",
+      "denomination": "SEAL - RING, HPC",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G6090",
+      "sn": "LENCAW1576",
+      "denomination": "SEAL - RING, HPC",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G6090",
+      "sn": "LENCAW7563",
+      "denomination": "SEAL - RING, HPC",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "30G6090",
+      "sn": "LENCAX5091",
+      "denomination": "SEAL - RING, HPC",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "31G0018",
+      "sn": "LKLBJA0608",
+      "denomination": "PLATE - RETAINING,",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "31G0101",
+      "sn": "LKLBF66785",
+      "denomination": "BLADE - HPT, 1 STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "31G0101",
+      "sn": "LKLBFF3654",
+      "denomination": "BLADE - HPT, 1 STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "31G0101",
+      "sn": "LKLBFF7744",
+      "denomination": "BLADE - HPT, 1 STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "31G0101",
+      "sn": "LKLBFF7748",
+      "denomination": "BLADE - HPT, 1 STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "31G0101",
+      "sn": "LKLBFG6146",
+      "denomination": "BLADE - HPT, 1 STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "31G0101",
+      "sn": "LKLBFG6487",
+      "denomination": "BLADE - HPT, 1 STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "31G0101",
+      "sn": "LKLBFG6737",
+      "denomination": "BLADE - HPT, 1 STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "31G0101",
+      "sn": "LKLBFG7125",
+      "denomination": "BLADE - HPT, 1 STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "31G0101",
+      "sn": "LKLBFG7157",
+      "denomination": "BLADE - HPT, 1 STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "31G0101",
+      "sn": "LKLBGG2653",
+      "denomination": "BLADE - HPT, 1 STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "31G0101",
+      "sn": "LKLBGG4230",
+      "denomination": "BLADE - HPT, 1 STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "31G0101",
+      "sn": "LKLBGG4762",
+      "denomination": "BLADE - HPT, 1 STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "31G0101",
+      "sn": "LKLBGG5861",
+      "denomination": "BLADE - HPT, 1 STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "31G0101",
+      "sn": "LKLBGM8470",
+      "denomination": "BLADE - HPT, 1 STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "31G0101",
+      "sn": "LKLBGN0426",
+      "denomination": "BLADE - HPT, 1 STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "31G0101",
+      "sn": "LKLBGN0670",
+      "denomination": "BLADE - HPT, 1 STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "31G0101",
+      "sn": "LKLBGN0934",
+      "denomination": "BLADE - HPT, 1 STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "31G0101",
+      "sn": "LKLBGN1633",
+      "denomination": "BLADE - HPT, 1 STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "31G0101",
+      "sn": "LKLBGN1635",
+      "denomination": "BLADE - HPT, 1 STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "31G0101",
+      "sn": "LKLBGN1663",
+      "denomination": "BLADE - HPT, 1 STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "31G0101",
+      "sn": "LKLBGN1730",
+      "denomination": "BLADE - HPT, 1 STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "31G0101",
+      "sn": "LKLBGN1757",
+      "denomination": "BLADE - HPT, 1 STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "31G0101",
+      "sn": "LKLBGN1857",
+      "denomination": "BLADE - HPT, 1 STG",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5312695-01",
+      "sn": "LAEDBJ4169",
+      "denomination": "SEAL (OPTIONAL PART)",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "5322004-01",
+      "sn": "LLDGAR2057",
+      "denomination": "CASE - TURBINE",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "636-5313-501",
+      "sn": "0000440",
+      "denomination": "DUCT ASSY-NAI",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "636D0002-519",
+      "sn": "201315",
+      "denomination": "NACELLE ANTI-ICE SOLENOIDS MANIFOLD",
+      "engine_model": "PW1100"
+    },
+    {
+      "pn": "0205K0S600",
+      "sn": "1504034",
+      "denomination": "SWITCH O/H DET HP/IPT DISC",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "21SN04-104D",
+      "sn": "J111A",
+      "denomination": "PRESSURE SWITCH ASSEMBLY",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "21SN04-104D",
+      "sn": "P1369",
+      "denomination": "PRESSURE SWITCH ASSEMBLY",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "CH34743",
+      "sn": "20003908",
+      "denomination": "PLUG IGNITER",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "D3292-4000A",
+      "sn": "M100398",
+      "denomination": "COOLER OIL-AIR COOLED IDG",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "FB222112",
+      "sn": "EZQD11",
+      "denomination": "BEARING BALL IP LOCATION",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "FB222165",
+      "sn": "FIPJ39",
+      "denomination": "BEARING BALL",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "FW16689",
+      "sn": "SETM08774/A",
+      "denomination": "DISCO LPT 2",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "FW29138",
+      "sn": "CN62962907",
+      "denomination": "LPT SHAFT INTERIOR TUBE",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "FW30433",
+      "sn": "BAEF6422A",
+      "denomination": "SHAFT LPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "FW62968",
+      "sn": "20229916442",
+      "denomination": "BEARING HOUSING",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "FW62968",
+      "sn": "202299137284",
+      "denomination": "BEARING HOUSING",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "LK74826",
+      "sn": "DPQD66",
+      "denomination": "BEARING",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "LK74930",
+      "sn": "AD950-1C181",
+      "denomination": "BEARING ROLLER",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "LK83059",
+      "sn": "00043",
+      "denomination": "BEARING HOUSING",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "N14FF104",
+      "sn": "1414R",
+      "denomination": "THROTLE ANGLE TRANSDUCER",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL18114",
+      "sn": "MW0067138",
+      "denomination": "DISCO HPC 4-6",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL29031",
+      "sn": "SETY01683",
+      "denomination": "DISCO LPT 3",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL30176",
+      "sn": "DN65325",
+      "denomination": "DISCO 1-6",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL31991",
+      "sn": "303471",
+      "denomination": "CARTER STG 2 - 6",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL37300",
+      "sn": "G/LJ1409",
+      "denomination": "SHROUD STG 2",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL37300",
+      "sn": "G/LJ1284",
+      "denomination": "SHROUD STG 2",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL37571",
+      "sn": "BAEF4936",
+      "denomination": "SHAFT IPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "00378RC18",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "00726RC10",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "00743RC4",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "00748RC12",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "00854RC4",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "00864RC12",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "00865RC15",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "00882RC8",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "00886RC4",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "00887RC7",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "00898RC2",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "00945RC3",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06009C7",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06025C17",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06049C14",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06087C14",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06087C5",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06089C17",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06095C5",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06095C6",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06116C4",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06139C2",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06148C12",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06148C15",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06148C20",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06148C8",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06149C1",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06149C7",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06151C15",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06165C10",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06165C12",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06165C13",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06165C14",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06165C15",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06165C8",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06167C11",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06169C5",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06179C11",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06179C2",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06179C5",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06194C4",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06195C2",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06195C3",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06195C8",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06202C15",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06202C17",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06203C2",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06203C4",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06203C6",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06216C15",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06216C20",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06219C3",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06221C13",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06221C16",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06267C18",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06270C1",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "06270C13",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "13385C16",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "13824C16",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "13845C10",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "13997C8",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "14050C17",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "14101C14",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "14101C15",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "14195C15",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "14196C5",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "14196C6",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "14414C19",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "14446C8",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "14452C20",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "14487C11",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "14499C12",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "14499C13",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "14500C2",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "14501C4",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "14510C11",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "14516C15",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "14521C13",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "14542C5",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL38395",
+      "sn": "14542C6",
+      "denomination": "BLADES HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "UL39767",
+      "sn": "LDRCZ15439",
+      "denomination": "DISCO HPT",
+      "engine_model": "RB211-535E4"
+    },
+    {
+      "pn": "190130",
+      "sn": "P19-00061",
+      "denomination": "TERMOCOUPLE EGT",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "190130",
+      "sn": "P19-00071",
+      "denomination": "TERMOCOUPLE EGT",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "190130",
+      "sn": "P19-00072",
+      "denomination": "TERMOCOUPLE EGT",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "190130",
+      "sn": "P19-00097",
+      "denomination": "TERMOCOUPLE EGT",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "190130",
+      "sn": "PIT-00343",
+      "denomination": "TERMOCOUPLE EGT",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "190130",
+      "sn": "PIT-00397",
+      "denomination": "TERMOCOUPLE EGT",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "12536-16844-000",
+      "sn": "7010",
+      "denomination": "COOLER IDG OIL-FUEL COOLED",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "144-171-000-031",
+      "sn": "AK07938",
+      "denomination": "VIBRATION TRANSDUCER",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "144-171-000-031",
+      "sn": "0539",
+      "denomination": "VIBRATION TRANSDUCER",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "2A3423",
+      "sn": "PKLBKE2518",
+      "denomination": "SEAL AIR HPT-1",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "2A3499",
+      "sn": "2525L",
+      "denomination": "SEAL, ASSY OF,FACE;#4 BRG",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "2A3499",
+      "sn": "11739L",
+      "denomination": "SEAL, ASSY OF,FACE;#4 BRG",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "2A3543",
+      "sn": "PGGUAJ8603",
+      "denomination": "SEAL, RING HOLDER",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "2A4157",
+      "sn": "PKLBJE6800",
+      "denomination": "SEAL AIR HPT-2",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "2A4157",
+      "sn": "PKLBH32448",
+      "denomination": "SEAL AIR HPT-2",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "2A4157",
+      "sn": "PKLBJ79027",
+      "denomination": "SEAL AIR HPT-2",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "2A4802",
+      "sn": "PKLBKU8651",
+      "denomination": "HUB HPT-2",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "2A4802",
+      "sn": "PKLBKU9232",
+      "denomination": "HUB HPT-2",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "2A4802",
+      "sn": "PKLBKY6744",
+      "denomination": "HUB HPT-2",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "2A4802",
+      "sn": "PKLBF97984",
+      "denomination": "HUB HPT-2",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "2A5001",
+      "sn": "PKLBF73276",
+      "denomination": "HUB HPT-1",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "2A5001",
+      "sn": "PKLBR59992",
+      "denomination": "HUB HPT-1",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "30030-000",
+      "sn": "1076758",
+      "denomination": "THERMO COUPLE",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "30030-000",
+      "sn": "1099212",
+      "denomination": "THERMO COUPLE",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "30030-000",
+      "sn": "1101860",
+      "denomination": "THERMO COUPLE",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "30030-000",
+      "sn": "1101869",
+      "denomination": "THERMO COUPLE",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "30030-000",
+      "sn": "1101871",
+      "denomination": "THERMO COUPLE",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "30030-000",
+      "sn": "1101874",
+      "denomination": "THERMO COUPLE",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "30030-000",
+      "sn": "PSGCAR3429",
+      "denomination": "THERMO COUPLE",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "30030-000",
+      "sn": "PSGCAR4995",
+      "denomination": "THERMO COUPLE",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "30030-000",
+      "sn": "PSGCAR4996",
+      "denomination": "THERMO COUPLE",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "30030-000",
+      "sn": "PSGCAR4998",
+      "denomination": "THERMO COUPLE",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "30030-000",
+      "sn": "1063000",
+      "denomination": "THERMO COUPLE",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "30040-000",
+      "sn": "1075268",
+      "denomination": "THERMO COUPLE",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "30040-000",
+      "sn": "1103129",
+      "denomination": "THERMO COUPLE",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "30404-000",
+      "sn": "1164638",
+      "denomination": "THERMO COUPLE PROBE ASSEMBLY",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "30404-000",
+      "sn": "1163164",
+      "denomination": "THERMO COUPLE PROBE ASSEMBLY",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "30404-000",
+      "sn": "1167960",
+      "denomination": "THERMO COUPLE PROBE ASSEMBLY",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "30404-000",
+      "sn": "1166356",
+      "denomination": "THERMO COUPLE PROBE ASSEMBLY",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "30558-000",
+      "sn": "1138693",
+      "denomination": "EGT HARNESS AND JUNCTION BOX",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "30558-000",
+      "sn": "1153797",
+      "denomination": "EGT HARNESS AND JUNCTION BOX",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "30558-000",
+      "sn": "1168526",
+      "denomination": "EGT HARNESS AND JUNCTION BOX",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "3A2430",
+      "sn": "MAG59444",
+      "denomination": "DISC LPT-5 (PVL CAJA)",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "3A2996",
+      "sn": "MAG62452",
+      "denomination": "DISC LPT-6 (PVL CAJA)",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "512090-1",
+      "sn": "S19200307",
+      "denomination": "IGNITION LEAD",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "512090-1",
+      "sn": "S19370174",
+      "denomination": "IGNITION LEAD",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "512090-1",
+      "sn": "S21460218",
+      "denomination": "IGNITION LEAD",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "512090-1",
+      "sn": "S23420048",
+      "denomination": "IGNITION LEAD",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "512090-1",
+      "sn": "S23480459",
+      "denomination": "IGNITION LEAD",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "512090-1",
+      "sn": "S23480460",
+      "denomination": "IGNITION LEAD",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "512090-1",
+      "sn": "Y23167",
+      "denomination": "IGNITION LEAD",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "5950041-108",
+      "sn": "2493",
+      "denomination": "HP10 BLEED VALVE",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "5W2198",
+      "sn": "JM5249",
+      "denomination": "CASE, ASSY OF LPC MID",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "6773F010000",
+      "sn": "6773-11710",
+      "denomination": "HP BLEED VALVE",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "6A5682",
+      "sn": "RRC6CC37",
+      "denomination": "HPC REAR OUTER CASE",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "6A5878",
+      "sn": "12618",
+      "denomination": "EGT ELECTRICAL HARNESS",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "6A5878",
+      "sn": "11456",
+      "denomination": "EGT ELECTRICAL HARNESS",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "6A7546",
+      "sn": "RMW0059933",
+      "denomination": "STAGE 9 TO 12 DISK",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "6A7614",
+      "sn": "RGV51784",
+      "denomination": "BLADE, ASSY",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "6A8162",
+      "sn": "MK01041",
+      "denomination": "HPC REAR OUTER CASE",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "6B1404",
+      "sn": "RRD6409",
+      "denomination": "STAGE 3 TO 8 DISK",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "6B1404",
+      "sn": "RRD6529",
+      "denomination": "STAGE 3 TO 8 DISK",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "6B1404",
+      "sn": "RRD6559",
+      "denomination": "STAGE 3 TO 8 DISK",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "6B1404",
+      "sn": "RRD6655",
+      "denomination": "STAGE 3 TO 8 DISK",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "6B1404",
+      "sn": "RRD6778",
+      "denomination": "STAGE 3 TO 8 DISK",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "6B1404",
+      "sn": "RRD7743",
+      "denomination": "STAGE 3 TO 8 DISK",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "6B1404",
+      "sn": "RRD9343",
+      "denomination": "STAGE 3 TO 8 DISK",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "6B1404",
+      "sn": "RRD6456",
+      "denomination": "STAGE 3 TO 8 DISK",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "6B1404",
+      "sn": "RRD6591",
+      "denomination": "STAGE 3 TO 8 DISK",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "6B1404",
+      "sn": "RRD7183",
+      "denomination": "STAGE 3 TO 8 DISK",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "790425A6",
+      "sn": "PS4-0296",
+      "denomination": "STARTER PNEUMATIC",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "792-6-20",
+      "sn": "PSGCAL5444",
+      "denomination": "T4.9 THERMOCOUPLE",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "9045405-7",
+      "sn": "Y0515",
+      "denomination": "IGNITION LEADS",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "AC69924",
+      "sn": "ELU072",
+      "denomination": "HP7 BLEED VALVE",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "CH53564-1",
+      "sn": "22040717",
+      "denomination": "PLUG IGNITER",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "PG9903-300-40105",
+      "sn": "DTAR985",
+      "denomination": "NO. 4 BEARING PRESSURE TRANSDUCER",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "RP162-02",
+      "sn": "8676",
+      "denomination": "NACELLE TEMPERATURE SENSOR",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "RP162-02",
+      "sn": "12613",
+      "denomination": "NACELLE TEMPERATURE SENSOR",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "RP162-02",
+      "sn": "13003",
+      "denomination": "NACELLE TEMPERATURE SENSOR",
+      "engine_model": "V2500"
+    },
+    {
+      "pn": "RP162-02",
+      "sn": "12134",
+      "denomination": "NACELLE TEMPERATURE SENSOR",
+      "engine_model": "V2500"
+    }
+  ]
+}

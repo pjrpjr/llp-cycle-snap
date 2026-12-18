@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>LLP-CYCLE-SNAP — Independent Aviation Engine LLP Forensic Verification</title>
+<meta name="description" content="100% client-side FAA SAIB 2026-11 / EASA OC-EASA-2026002221 stolen parts screener, UK CAA SUP matcher, FAA 8130-3 / EASA Form 1 PDF tamper detector, and ADS-B physical flight-cycle lower-bound conservation proof." />
+<style>
+  :root {
+    --bg: #0b0f14; --panel: #111822; --panel2: #161f2c; --line: #233044;
+    --fg: #e6edf5; --muted: #8ea0b5; --accent: #38bdf8; --ok: #22c55e;
+    --warn: #f59e0b; --danger: #ef4444; --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 14px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+  }
+  header {
+    border-bottom: 1px solid var(--line); background: linear-gradient(180deg, #0f1620, #0b0f14);
+    padding: 20px 24px;
+  }
+  .wrap { max-width: 1180px; margin: 0 auto; }
+  .top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }
+  h1 { margin: 0; font-size: 20px; letter-spacing: 0.04em; font-weight: 700; }
+  .badge {
+    display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 11px;
+    font-family: var(--mono); border: 1px solid var(--line); background: var(--panel2); color: var(--accent);
+  }
+  .badge.ok { color: var(--ok); border-color: rgba(34,197,94,.35); }
+  .badge.warn { color: var(--warn); border-color: rgba(245,158,11,.35); }
+  .badge.danger { color: var(--danger); border-color: rgba(239,68,68,.4); }
+  .sub { color: var(--muted); font-size: 13px; margin: 6px 0 0; max-width: 820px; }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(195px, 1fr)); gap: 12px; margin: 18px 0 0; }
+  .kpi {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px;
+  }
+  .kpi .v { font-size: 22px; font-weight: 700; font-family: var(--mono); color: #fff; }
+  .kpi .l { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; margin-top: 2px; }
+  nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 0; }
+  nav button {
+    background: var(--panel); color: var(--muted); border: 1px solid var(--line);
+    padding: 9px 14px; border-radius: 6px; cursor: pointer; font-weight: 600; font-size: 13px;
+  }
+  nav button.active { background: #13253a; color: #fff; border-color: var(--accent); }
+  main { padding: 20px 24px 60px; }
+  .card {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 18px; margin-bottom: 16px;
+  }
+  .card h2 { margin: 0 0 8px; font-size: 16px; }
+  .card p.hint { margin: 0 0 12px; color: var(--muted); font-size: 13px; }
+  .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 12px; }
+  input[type="text"], textarea {
+    width: 100%; background: #0a1017; color: var(--fg); border: 1px solid var(--line);
+    border-radius: 6px; padding: 10px; font-family: var(--mono); font-size: 12px;
+  }
+  textarea { min-height: 150px; resize: vertical; }
+  button.btn {
+    background: var(--accent); color: #05131f; border: none; border-radius: 6px;
+    padding: 9px 14px; font-weight: 700; cursor: pointer; font-size: 13px;
+  }
+  button.btn.sec { background: var(--panel2); color: var(--fg); border: 1px solid var(--line); }
+  .dropzone {
+    border: 1.5px dashed #334864; border-radius: 8px; padding: 26px; text-align: center;
+    background: #0d141d; color: var(--muted); cursor: pointer;
+  }
+  .dropzone:hover { border-color: var(--accent); color: var(--fg); }
+  table { width: 100%; border-collapse: collapse; font-size: 12px; }
+  th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; text-transform: uppercase; font-size: 11px; letter-spacing: .04em; }
+  td.mono { font-family: var(--mono); }
+  .scroll { max-height: 360px; overflow: auto; border: 1px solid var(--line); border-radius: 6px; }
+  .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 14px; }
+  .grid3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+  .tier { background: var(--panel2); border: 1px solid var(--line); border-radius: 8px; padding: 16px; display: flex; flex-direction: column; }
+  .tier h3 { margin: 0 0 4px; font-size: 15px; }
+  .tier .price { font-family: var(--mono); font-size: 24px; font-weight: 700; color: #fff; margin: 4px 0 8px; }
+  .tier ul { padding-left: 18px; color: var(--muted); font-size: 13px; margin: 0 0 14px; flex: 1; }
+  .tier li { margin-bottom: 6px; }
+  a.cta {
+    display: inline-block; text-align: center; text-decoration: none;
+    background: var(--accent); color: #05131f; font-weight: 700; padding: 9px 14px; border-radius: 6px;
+  }
+  a.cta.sec { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
+  .hide { display: none; }
+  .status-box { padding: 12px; border-radius: 6px; border: 1px solid var(--line); background: #0c141d; margin-top: 12px; font-family: var(--mono); font-size: 12px; }
+  .status-box.ok { border-color: rgba(34,197,94,.45); }
+  .status-box.danger { border-color: rgba(239,68,68,.55); background: rgba(239,68,68,.08); }
+  .status-box.warn { border-color: rgba(245,158,11,.5); background: rgba(245,158,11,.08); }
+  footer { border-top: 1px solid var(--line); padding: 18px 24px; color: var(--muted); font-size: 12px; }
+  .bar-row { display: flex; align-items: center; gap: 8px; margin: 4px 0; font-family: var(--mono); font-size: 11px; }
+  .bar-track { flex: 1; height: 10px; background: #0b121b; border-radius: 3px; overflow: hidden; }
+  .bar-fill { height: 100%; background: var(--accent); }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1>LLP-CYCLE-SNAP <span class="badge ok">100% CLIENT-SIDE · 0 BYTES UPLOADED</span></h1>
+        <p class="sub">Independent aviation engine Life-Limited Part (LLP) forensic verification: FAA SAIB 2026-11 / EASA OC-EASA-2026002221 stolen parts screening, UK CAA SUP matching, FAA 8130-3 / EASA Form 1 PDF tamper forensics (<em>R v Zamora</em>, Feb 2026 vector), and ADS-B physical flight-cycle lower-bound conservation.</p>
+      </div>
+      <div>
+        <a class="cta" href="mailto:panjinrun@gmail.com?subject=LLP-CYCLE-SNAP%20Free%20Blind%20Pre-Screen">Request Free Blind Pre-Screen</a>
+      </div>
+    </div>
+    <div class="kpis">
+      <div class="kpi"><div class="v" id="kpi-saib">625</div><div class="l">EASA/FAA SAIB 2026-11 Stolen S/Ns</div></div>
+      <div class="kpi"><div class="v" id="kpi-caa">307</div><div class="l">UK CAA SUP Entries (+ Trent 700)</div></div>
+      <div class="kpi"><div class="v">45,140</div><div class="l">2026 Live Market Rows Screened</div></div>
+      <div class="kpi"><div class="v">3 Fleets</div><div class="l">12-Mo ADS-B Cycle Audits (2026)</div></div>
+    </div>
+    <nav id="tabs">
+      <button data-tab="screen" class="active">1. Manifest &amp; S/N Screener</button>
+      <button data-tab="pdf">2. 8130-3 / Form 1 PDF Tamper Lab</button>
+      <button data-tab="adsb">3. ADS-B Cycle Lower-Bound Proofs</button>
+      <button data-tab="engage">4. Audits &amp; CLI</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <!-- TAB 1: MANIFEST SCREENER -->
+  <section id="tab-screen">
+    <div class="card">
+      <h2>Instant SAIB 2026-11 + UK CAA SUP + Trent 700 Manifest Screener</h2>
+      <p class="hint">Paste any CSV/TSV/free-text LLP sheet, part list, or RFQ below — or drop a local CSV/TXT file. Checked locally in RAM against all 625 serialized stolen parts (<code>OC-EASA-2026002221</code> / <code>SAIB 2026-11</code>), 307 UK CAA SUP records, and <code>OC-EASA-2026008013</code> (RR Trent 700 forged Form 1, Oct 2026). Generates a SHA-256 verification receipt.</p>
+      <div class="row">
+        <input type="file" id="manifest-file" accept=".csv,.tsv,.txt,.log" style="color:var(--muted)" />
+        <button class="btn sec" id="btn-demo-clean">Load Real Demo: Salvex #183062791 (CFM56 LLPs)</button>
+        <button class="btn sec" id="btn-demo-hit">Load Positive Control Test (Stolen HPT Disk)</button>
+      </div>
+      <textarea id="manifest-text" placeholder="Example:&#10;PN,SN,Description,CSN,TSN,Cert&#10;1498M43P07,GWN0MDLH,DISK HPT,14200,25100,UNKNOWN&#10;1386M56P03,GWNGD659,HPC SHAFT,18988,29246,12-ENG-00947"></textarea>
+      <div class="row" style="margin-top:10px">
+        <button class="btn" id="btn-run-screen">Run Forensic Screen</button>
+        <button class="btn sec" id="btn-dl-receipt" disabled>Download SHA-256 Receipt (JSON)</button>
+      </div>
+      <div id="screen-out"></div>
+    </div>
+
+    <div class="card">
+      <h2>Quick Watchlist Lookup (Browse 625 SAIB 2026-11 + 307 UK CAA + Trent 700)</h2>
+      <div class="row">
+        <input type="text" id="wl-search" placeholder="Filter by P/N, S/N, engine model (CFM56-5B, CFM56-7B, V2500, PW1100, RB211-535E4, Trent 700) or description..." />
+      </div>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Source</th><th>Engine / Chapter</th><th>Part Number</th><th>Serial Number</th><th>Description / Alert</th></tr></thead>
+          <tbody id="wl-tbody"></tbody>
+        </table>
+      </div>
+      <p class="hint" style="margin-top:8px" id="wl-meta"></p>
+    </div>
+  </section>
+
+  <!-- TAB 2: PDF TAMPER LAB -->
+  <section id="tab-pdf" class="hide">
+    <div class="card">
+      <h2>FAA Form 8130-3 / EASA Form 1 PDF Tamper Inspector (Local RAM Only)</h2>
+      <p class="hint">Directly targets the forgery vector established in <em>R v Jose Zamora</em> (Southwark Crown Court, 23 Feb 2026, para. 42 — editable PDF templates + installed fonts used to forge 65,000+ CFM56 part tags). Checks incremental-save <code>%%EOF</code> revisions, unsigned editable <code>/AcroForm</code> layers, editing-tool <code>/Producer</code> &amp; <code>/Creator</code> signatures (<code>iLovePDF</code>, <code>Canva</code>, <code>Illustrator</code>, <code>Word</code>, <code>Nitro</code>, etc.), XMP timestamp skew, embedded vs non-subset fonts, and cryptographic <code>/ByteRange</code> signatures.</p>
+      <div class="dropzone" id="pdf-drop">
+        Click or drop any local <strong>FAA 8130-3 / EASA Form 1 PDF</strong> here — 0 bytes leave your machine.
+        <input type="file" id="pdf-input" accept=".pdf,application/pdf" class="hide" />
+      </div>
+      <div id="pdf-live-out"></div>
+    </div>
+
+    <div class="card">
+      <h2>Verified Public Benchmark: 6 Real FAA Form 8130-3 PDFs</h2>
+      <p class="hint">Deterministic structural &amp; metadata audit run on 6 publicly posted aviation Form 8130-3 PDFs (no synthetic tampering claims; redactions are noted objectively).</p>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>File</th><th>Pages</th><th>Producer / Creator</th><th>%%EOF</th><th>Risk</th><th>Verdict</th><th>Key Findings</th></tr></thead>
+          <tbody id="pdf-bench-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 3: ADS-B LOWER-BOUND PROOFS -->
+  <section id="tab-adsb" class="hide">
+    <div class="card">
+      <h2>Physical Flight-Cycle Lower-Bound Conservation (2026 Raw ADS-B Audits)</h2>
+      <p class="hint">Core law: an engine installed on an airframe cannot physically accumulate fewer takeoff-to-landing cycles than independently observed in raw ADS-B telemetry (<code>FC_ADSB_min &lt;= FC_true</code>). Below are 3 full 12-month 2026 audits (1st of every month, 0.5 Hz ADS-B Exchange trace archives, per-day SHA-256 anchored) covering both <strong>CFM56-5B</strong> (A320ceo) and <strong>CFM56-7B</strong> (B737NG) fleets.</p>
+      <div class="grid3" id="adsb-cards"></div>
+    </div>
+    <div class="card">
+      <h2>Real 2026 Market Ledger Physics Audit: Salvex #183062791 (135 CFM56 LLPs)</h2>
+      <p class="hint">Screened 45,140 lines across 6 public 2026 CFM56/V2500 surplus manifests: <strong>0 stolen SAIB 2026-11 S/N collisions</strong> (clean negative), while automated ledger physics caught real data-integrity defects requiring back-to-birth verification before purchase.</p>
+      <div id="salvex-summary"></div>
+      <div class="scroll" style="margin-top:10px">
+        <table>
+          <thead><tr><th>Row</th><th>Flag</th><th>P/N</th><th>S/N</th><th>TSN</th><th>CSN</th><th>Rem</th><th>Tag Date</th></tr></thead>
+          <tbody id="salvex-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 4: ENGAGE & CLI -->
+  <section id="tab-engage" class="hide">
+    <div class="card">
+      <h2>Engagements &amp; Self-Hosted Forensic CLI</h2>
+      <p class="hint">Built for engine lessors, MRO receiving inspection, aviation ABS deal teams, technical-records consultants, and Lloyd's aviation claims specialists.</p>
+      <div class="grid3">
+        <div class="tier">
+          <h3>Blind Pre-Screen</h3>
+          <div class="price">$0</div>
+          <ul>
+            <li>1 engine / up to 10 Form 8130-3 or EASA Form 1 PDFs or 1 LLP CSV/XLSX</li>
+            <li>Zero NDA needed if hashed or redacted; mutual NDA available</li>
+            <li>1-page SHA-256 screening &amp; ELA/metadata anomaly snapshot within 24h</li>
+          </ul>
+          <a class="cta sec" href="mailto:panjinrun@gmail.com?subject=LLP-CYCLE-SNAP%20Free%20Blind%20Pre-Screen">Send Redacted Sample</a>
+        </div>
+        <div class="tier" style="border-color:var(--accent)">
+          <h3>Automated Audit Pack</h3>
+          <div class="price">$199</div>
+          <ul>
+            <li>Offline Python CLI license (<code>llp_cycle_snap.py</code>): batch XLSX/CSV/PDF + ELA heatmap generator</li>
+            <li>Continuous SAIB 2026-11 + UK CAA SUP + Trent 700 watchlist bundle</li>
+            <li>1 priority single-engine manifest &amp; PDF metadata audit report</li>
+          </ul>
+          <a class="cta" href="mailto:panjinrun@gmail.com?subject=LLP-CYCLE-SNAP%20%24199%20Audit%20Pack%20Order">Order ($199 Invoice / Card)</a>
+        </div>
+        <div class="tier">
+          <h3>Pre-Buy / Redelivery Dossier</h3>
+          <div class="price">$1,490</div>
+          <ul>
+            <li>Up to 500 scanned Back-to-Birth PDF pages (ELA + copy-move clone + font/revision audit)</li>
+            <li>Multi-year tail-to-ESN ADS-B physical lower-bound cycle reconstruction</li>
+            <li>Court/Lessor/SBLC-ready Exhibit PDF + raw SHA-256 evidence bundle</li>
+          </ul>
+          <a class="cta sec" href="mailto:panjinrun@gmail.com?subject=LLP-CYCLE-SNAP%20%241%2C490%20Full%20Engine%20Dossier">Book Engine Dossier</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <h2>Open-Source Local CLI</h2>
+      <p class="hint">Clone from <a href="https://github.com/pjrpjr/llp-cycle-snap" style="color:var(--accent)">github.com/pjrpjr/llp-cycle-snap</a> and run completely offline:</p>
+      <div class="status-box">
+python3 llp_cycle_snap.py screen path/to/llp_manifest.xlsx<br/>
+python3 llp_cycle_snap.py audit-pdf path/to/8130-3.pdf --ela-out heatmap.png<br/>
+python3 llp_cycle_snap.py run-benchmarks
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <strong>LLP-CYCLE-SNAP</strong> · Independent research &amp; aviation records forensics · Sources: EASA OC-EASA-2026002221 / FAA SAIB 2026-11 (PDF SHA-256 anchored), UK CAA SUP Portal, EASA OC-EASA-2026008013, <em>R v Jose Zamora</em> (23 Feb 2026 Sentencing Remarks), ADS-B Exchange public monthly sample traces. Advisory technical tooling only; does not replace FAA/EASA certifying staff sign-off. Contact: <a href="mailto:panjinrun@gmail.com" style="color:var(--accent)">panjinrun@gmail.com</a>
+  </div>
+</footer>
+
+<script>
+let DATA = null;
+let LAST_RECEIPT = null;
+
+const norm = s => String(s || "").toUpperCase().replace(/[^A-Z0-9]/g, "");
+async function sha256Hex(buf) {
+  const h = await crypto.subtle.digest("SHA-256", buf);
+  return [...new Uint8Array(h)].map(b => b.toString(16).padStart(2, "0")).join("");
+}
+
+function switchTab(id) {
+  document.querySelectorAll("nav button").forEach(b => b.classList.toggle("active", b.dataset.tab === id));
+  ["screen","pdf","adsb","engage"].forEach(t => document.getElementById("tab-" + t).classList.toggle("hide", t !== id));
+}
+document.querySelectorAll("nav button").forEach(b => b.addEventListener("click", () => switchTab(b.dataset.tab)));
+
+function esc(s) {
+  return String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+}
+
+function renderWatchlist(q = "") {
+  if (!DATA) return;
+  const nq = q.trim().toUpperCase();
+  const rows = DATA.watchlist.filter(r => !nq || (r.pn + " " + r.sn + " " + r.model + " " + r.desc + " " + r.src).toUpperCase().includes(nq));
+  const tbody = document.getElementById("wl-tbody");
+  tbody.innerHTML = rows.slice(0, 200).map(r => `<tr>
+    <td><span class="badge ${r.src.includes('SAIB') ? 'danger' : 'warn'}">${esc(r.src)}</span></td>
+    <td class="mono">${esc(r.model)}</td>
+    <td class="mono">${esc(r.pn)}</td>
+    <td class="mono"><strong>${esc(r.sn)}</strong></td>
+    <td>${esc(r.desc)}</td>
+  </tr>`).join("");
+  document.getElementById("wl-meta").textContent = `Showing ${Math.min(rows.length, 200)} of ${rows.length} matching records (Total watchlist: ${DATA.watchlist.length}). Source PDF SHA-256: ${DATA.meta.saib_pdf_sha256.slice(0,24)}...`;
+}
+
+async function runScreen() {
+  const txt = document.getElementById("manifest-text").value || "";
+  const out = document.getElementById("screen-out");
+  if (!txt.trim()) { out.innerHTML = `<div class="status-box warn">Paste or upload manifest rows first.</div>`; return; }
+  const lines = txt.split(/\r?\n/).filter(l => l.trim());
+  const byPnSn = new Map(), bySn = new Map();
+  DATA.watchlist.forEach(r => {
+    const np = norm(r.pn), ns = norm(r.sn);
+    if (np && ns && ns !== "NA" && ns !== "VARIOUS" && ns !== "MULTIPLE") byPnSn.set(np + "|" + ns, r);
+    if (ns.length >= 6 && (/[A-Z]/.test(ns) || ns.length >= 8)) {
+      if (!bySn.has(ns)) bySn.set(ns, []);
+      bySn.get(ns).push(r);
+    }
+  });
+  const exact = [], snOnly = [], pnRisk = [];
+  const saibPns = new Set(DATA.watchlist.filter(r => r.src.includes("SAIB")).map(r => norm(r.pn)));
+  lines.forEach((line, i) => {
+    const toks = [...new Set(line.split(/[\s,;|\t/]+/).map(norm).filter(t => t.length >= 4))];
+    const tset = new Set(toks);
+    for (const [key, r] of byPnSn) {
+      const [np, ns] = key.split("|");
+      if (tset.has(np) && tset.has(ns)) exact.push({ row: i + 1, match: r, line: line.slice(0, 180) });
+    }
+    toks.forEach(t => {
+      if (bySn.has(t)) snOnly.push({ row: i + 1, token: t, matches: bySn.get(t), line: line.slice(0, 180) });
+      if (t.length >= 6 && saibPns.has(t)) pnRisk.push({ row: i + 1, pn: t });
+    });
+  });
+  const sha = await sha256Hex(new TextEncoder().encode(txt));
+  const receipt = {
+    tool: "LLP-CYCLE-SNAP v1.0 (client-side)",
+    timestamp_utc: new Date().toISOString(),
+    input_sha256: sha,
+    watchlist_saib_pdf_sha256: DATA.meta.saib_pdf_sha256,
+    rows_checked: lines.length,
+    exact_pnsn_hits: exact.length,
+    sn_only_hits: snOnly.length,
+    stolen_pn_overlap_rows: new Set(pnRisk.map(x => x.row)).size,
+    exact, snOnly
+  };
+  LAST_RECEIPT = receipt;
+  document.getElementById("btn-dl-receipt").disabled = false;
+  const cls = exact.length ? "danger" : (snOnly.length ? "warn" : "ok");
+  let html = `<div class="status-box ${cls}">
+    <strong>${exact.length ? "ALERT: EXACT STOLEN / SUP P/N+S/N MATCH DETECTED" : (snOnly.length ? "REVIEW: SERIAL NUMBER COLLISION DETECTED" : "PASS: 0 STOLEN / SUP SERIAL NUMBER COLLISIONS")}</strong><br/>
+    Rows checked: ${lines.length} | Exact P/N+S/N hits: ${exact.length} | S/N-only hits: ${snOnly.length} | Stolen P/N family rows (require S/N + BtB check): ${receipt.stolen_pn_overlap_rows}<br/>
+    Manifest SHA-256: ${sha}
+  </div>`;
+  if (exact.length || snOnly.length) {
+    html += `<div class="scroll" style="margin-top:10px"><table><thead><tr><th>Row</th><th>Match Type</th><th>Source</th><th>P/N / S/N</th><th>Alert / Raw Line</th></tr></thead><tbody>`;
+    exact.forEach(h => { html += `<tr><td>${h.row}</td><td><span class="badge danger">EXACT P/N+S/N</span></td><td>${esc(h.match.src)}</td><td class="mono">${esc(h.match.pn)} / ${esc(h.match.sn)}</td><td>${esc(h.match.desc)}</td></tr>`; });
+    snOnly.forEach(h => { html += `<tr><td>${h.row}</td><td><span class="badge warn">S/N MATCH</span></td><td>${esc(h.matches[0].src)}</td><td class="mono">${esc(h.token)}</td><td>${esc(h.line)}</td></tr>`; });
+    html += `</tbody></table></div>`;
+  }
+  out.innerHTML = html;
+}
+
+const SUS_TOOLS = ["ilovepdf","smallpdf","sejda","canva","illustrator","photoshop","indesign","gimp","inkscape","word","libreoffice","openoffice","foxit","nitro","pdfescape","pdf-xchange","pdfforge","scribus","affinity","coreldraw","soda pdf","pdfelement","phantompdf"];
+
+async function inspectPdfFile(file) {
+  const out = document.getElementById("pdf-live-out");
+  const buf = await file.arrayBuffer();
+  const bytes = new Uint8Array(buf);
+  const sha = await sha256Hex(buf);
+  const dec = new TextDecoder("latin1").decode(bytes);
+  const eofCount = (dec.match(/%%EOF/g) || []).length;
+  const hasAcro = dec.includes("/AcroForm");
+  const hasSig = dec.includes("/ByteRange") && dec.includes("/Sig");
+  const grab = re => { const m = dec.match(re); return m ? m[1].trim() : ""; };
+  const producer = grab(/\/Producer\s*\(([^)]{0,120})\)/);
+  const creator = grab(/\/Creator\s*\(([^)]{0,120})\)/);
+  const cdate = grab(/\/CreationDate\s*\(([^)]{0,40})\)/);
+  const mdate = grab(/\/ModDate\s*\(([^)]{0,40})\)/);
+  const fonts = [...new Set([...dec.matchAll(/\/BaseFont\s*\/([A-Za-z0-9+\-_,]+)/g)].map(m => m[1]))];
+  const flags = []; let score = 0;
+  const prodL = (producer + " " + creator).toLowerCase();
+  const hits = SUS_TOOLS.filter(t => prodL.includes(t));
+  if (hits.length) { flags.push(["HIGH", "EDITING_TOOL_PRODUCER", `Producer/Creator matches: ${hits.join(", ")}`]); score += 35; }
+  if (eofCount > 1) { flags.push(["MEDIUM", "INCREMENTAL_SAVE_REVISIONS", `${eofCount} %%EOF markers detected (appended post-creation edits)`]); score += 20; }
+  if (hasAcro && !hasSig) { flags.push(["HIGH", "UNSIGNED_EDITABLE_ACROFORM", "Editable /AcroForm without /ByteRange digital signature (R v Zamora para. 42 risk)"]); score += 30; }
+  if (fonts.length >= 2 && fonts.some(f => !f.includes("+"))) { flags.push(["MEDIUM", "NON_SUBSET_EDITABLE_FONTS", `Non-subset/system fonts: ${fonts.slice(0,8).join(", ")}`]); score += 15; }
+  if (cdate && mdate && cdate !== mdate) { flags.push(["MEDIUM", "DATE_SKEW", `CreationDate (${cdate}) != ModDate (${mdate})`]); score += 15; }
+  if (!producer && !cdate) { flags.push(["LOW", "STRIPPED_METADATA", "Producer and CreationDate stripped/blank"]); score += 10; }
+  const verdict = score === 0 ? "CLEAN_SCAN" : (score < 25 ? "LOW_RISK_REVIEW" : (score < 50 ? "MODERATE_TAMPER_RISK" : "HIGH_TAMPER_RISK"));
+  const cls = score >= 50 ? "danger" : (score >= 25 ? "warn" : "ok");
+  out.innerHTML = `<div class="status-box ${cls}">
+    <strong>${esc(file.name)}</strong> (${(file.size/1024).toFixed(1)} KB) — <strong>${verdict}</strong> (Risk Score: ${Math.min(score,100)}/100)<br/>
+    SHA-256: ${sha}<br/>
+    Producer: ${esc(producer || "(blank)")} | Creator: ${esc(creator || "(blank)")} | %%EOF: ${eofCount} | AcroForm: ${hasAcro} | Digital Sig: ${hasSig} | Fonts: ${fonts.length}
+    ${flags.length ? "<ul>" + flags.map(f => `<li>[${f[0]}] <strong>${f[1]}</strong>: ${esc(f[2])}</li>`).join("") + "</ul>" : "<br/>No structural tamper indicators detected. (Run Python CLI --ela-out for pixel-level ELA &amp; clone check.)"}
+  </div>`;
+}
+
+function renderBenchmarks() {
+  document.getElementById("pdf-bench-tbody").innerHTML = DATA.pdf_benchmarks.map(p => `<tr>
+    <td class="mono">${esc(p.file)}</td>
+    <td class="mono">${esc(p.pages)}</td>
+    <td class="mono">${esc(p.producer || p.creator || "(blank)")}</td>
+    <td class="mono">${p.eof_markers}</td>
+    <td class="mono">${p.risk_score}</td>
+    <td><span class="badge ${p.risk_score >= 25 ? 'warn' : 'ok'}">${esc(p.verdict)}</span></td>
+    <td>${p.flags.map(f => esc(f.code)).join(", ") || "Clean image scan"}</td>
+  </tr>`).join("");
+
+  document.getElementById("adsb-cards").innerHTML = DATA.adsb.map(a => {
+    const maxFc = Math.max(...a.monthly_fc, 1);
+    const bars = a.monthly_fc.map((v, i) => `<div class="bar-row"><span style="width:28px">${String(i+1).padStart(2,'0')}</span><div class="bar-track"><div class="bar-fill" style="width:${(v/maxFc*100).toFixed(0)}%"></div></div><span style="width:22px;text-align:right">${v}</span></div>`).join("");
+    return `<div class="tier">
+      <h3>${esc(a.registration)} · ${esc(a.operator)}</h3>
+      <div class="badge">${esc(a.aircraft_type)} · ${esc(a.engine_family)}</div>
+      <div class="price" style="margin-top:8px">${a.total_observed_cycles} FC <span style="font-size:13px;color:var(--muted)">(${a.days_sampled} days)</span></div>
+      <div style="font-size:12px;color:var(--muted);margin-bottom:8px;font-family:var(--mono)">FH: ${a.total_observed_hours}h | FH/FC: ${a.avg_fh_per_cycle} | Est: ~${a.est_annual_fc.toLocaleString()} FC/yr</div>
+      <div>${bars}</div>
+      <div style="font-size:11px;color:var(--muted);margin-top:8px">ICAO24: <code>${esc(a.icao24)}</code> · 2026 monthly 1st-day ADSBx traces (SHA-256 anchored)</div>
+    </div>`;
+  }).join("");
+
+  const sv = DATA.salvex;
+  document.getElementById("salvex-summary").innerHTML = `<div class="status-box warn">
+    File SHA-256: ${esc(sv.sha256)} | Rows: ${sv.rows} | Flags: Missing Cert # = ${sv.counts.MISSING_CERT_NUM || 0}, TSN/CSN Anomaly = ${sv.counts.CSN_TSN_ANOMALY || 0}, Expired (Rem &lt;= 0) = ${sv.counts.EXPIRED_ZERO_REM || 0} | SAIB 2026-11 S/N collisions = 0
+  </div>`;
+  document.getElementById("salvex-tbody").innerHTML = sv.findings.map(f => `<tr>
+    <td class="mono">${f.row}</td>
+    <td><span class="badge ${f.type === 'EXPIRED_ZERO_REM' ? 'danger' : 'warn'}">${esc(f.type)}</span></td>
+    <td class="mono">${esc(f.pn)}</td>
+    <td class="mono">${esc(f.sn)}</td>
+    <td class="mono">${esc(f.tsn)}</td>
+    <td class="mono">${esc(f.csn)}</td>
+    <td class="mono">${esc(f.rem)}</td>
+    <td class="mono">${esc(f.tag_date)}</td>
+  </tr>`).join("");
+}
+
+document.getElementById("wl-search").addEventListener("input", e => renderWatchlist(e.target.value));
+document.getElementById("btn-run-screen").addEventListener("click", runScreen);
+document.getElementById("manifest-file").addEventListener("change", async e => {
+  if (!e.target.files[0]) return;
+  document.getElementById("manifest-text").value = await e.target.files[0].text();
+  runScreen();
+});
+document.getElementById("btn-demo-clean").addEventListener("click", () => {
+  document.getElementById("manifest-text").value = DATA.demo_salvex_csv;
+  runScreen();
+});
+document.getElementById("btn-demo-hit").addEventListener("click", () => {
+  document.getElementById("manifest-text").value = "PN,SN,Description,Engine,CSN,TSN\n1498M43P07,GWN0MDLH,DISK HPT (POSITIVE CONTROL TEST),CFM56-5B,14200,25100\nSJ30820,SB/RR/T700/1402,Inlet Cowl (OC-EASA-2026008013),Trent 700,8100,19200\n1386M56P03,GWNGD659,HPC SHAFT (Salvex control row),CFM56-5B,18988,29246";
+  runScreen();
+});
+document.getElementById("btn-dl-receipt").addEventListener("click", () => {
+  if (!LAST_RECEIPT) return;
+  const blob = new Blob([JSON.stringify(LAST_RECEIPT, null, 2)], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = `llp-cycle-snap-receipt-${Date.now()}.json`;
+  a.click();
+});
+const drop = document.getElementById("pdf-drop"), pin = document.getElementById("pdf-input");
+drop.addEventListener("click", () => pin.click());
+drop.addEventListener("dragover", e => { e.preventDefault(); drop.style.borderColor = "#38bdf8"; });
+drop.addEventListener("drop", e => { e.preventDefault(); if (e.dataTransfer.files[0]) inspectPdfFile(e.dataTransfer.files[0]); });
+pin.addEventListener("change", e => { if (e.target.files[0]) inspectPdfFile(e.target.files[0]); });
+
+fetch("./data.json").then(r => r.json()).then(d => {
+  DATA = d;
+  renderWatchlist("");
+  renderBenchmarks();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,2463 @@
+{
+  "source": "UK CAA Suspected Unapproved Parts Table + EASA OC-EASA-2026008013",
+  "source_html_sha256": "e3ff8da9c1fa74c00ab00689e89d07dac815be26a87e6ead71ef00970149c773",
+  "count": 307,
+  "entries": [
+    {
+      "date": "09 March 2020",
+      "title": "Missing",
+      "chapter": "32 - Landing Gear",
+      "part_name": "BRAKE ASSY-MLG",
+      "pn": "2-1684",
+      "sn": "A1216"
+    },
+    {
+      "date": "11 March 2020",
+      "title": "Missing",
+      "chapter": "38 - Water / Waste",
+      "part_name": "VALVE ASSY-FILL & DRAIN",
+      "pn": "D06C00",
+      "sn": "2711"
+    },
+    {
+      "date": "06 October 2020",
+      "title": "Missing",
+      "chapter": "32 - Landing Gear",
+      "part_name": "WHEEL ASSY-NLG WITH TYRE",
+      "pn": "3-1531-3",
+      "sn": "B2849;B2849"
+    },
+    {
+      "date": "06 October 2020",
+      "title": "Missing",
+      "chapter": "32 - Landing Gear",
+      "part_name": "WHEEL ASSY-NLG WITH TYRE",
+      "pn": "3-1531-3",
+      "sn": "A8143;A8143"
+    },
+    {
+      "date": "23 November 2020",
+      "title": "Missing",
+      "chapter": "23 - Communications",
+      "part_name": "CONTROLLER ASSY-LCD",
+      "pn": "8420B1-401",
+      "sn": "8420B1-401-1216"
+    },
+    {
+      "date": "16 December 2020",
+      "title": "Missing",
+      "chapter": "25 - Equipment/Furnishings",
+      "part_name": "NET ASSY-DOOR, TYPE C",
+      "pn": "AC40-0209900",
+      "sn": "23991/014"
+    },
+    {
+      "date": "04 January 2021",
+      "title": "Missing",
+      "chapter": "32 - Landing Gear",
+      "part_name": "WHEEL ASSY-MLG",
+      "pn": "3-1530-2",
+      "sn": "8507;8507"
+    },
+    {
+      "date": "18 January 2021",
+      "title": "Missing",
+      "chapter": "25 - Equipment/Furnishings",
+      "part_name": "FIRST AID KIT-EASYJET",
+      "pn": "K0000000290",
+      "sn": "3788"
+    },
+    {
+      "date": "18 January 2021",
+      "title": "Missing",
+      "chapter": "25 - Equipment/Furnishings",
+      "part_name": "FIRST AID KIT-EASYJET",
+      "pn": "K0000000290",
+      "sn": "3696"
+    },
+    {
+      "date": "27 January 2021",
+      "title": "Missing",
+      "chapter": "35 - Oxygen",
+      "part_name": "CONTAINER-OXYGEN, 2 MASK - LAV",
+      "pn": "22C15L150460009",
+      "sn": "A881A1002"
+    },
+    {
+      "date": "28 June 2021",
+      "title": "Missing",
+      "chapter": "25 - Equipment/Furnishings",
+      "part_name": "OVEN ASSY",
+      "pn": "8203-11-0000-01",
+      "sn": "09-02-26485"
+    },
+    {
+      "date": "28 June 2021",
+      "title": "Missing",
+      "chapter": "25 - Equipment/Furnishings",
+      "part_name": "OVEN ASSY",
+      "pn": "8203-11-0000-01",
+      "sn": "09-02-26486"
+    },
+    {
+      "date": "28 June 2021",
+      "title": "Missing",
+      "chapter": "25 - Equipment/Furnishings",
+      "part_name": "COFFEE MAKER",
+      "pn": "3510-0044-05",
+      "sn": "210746010"
+    },
+    {
+      "date": "28 June 2021",
+      "title": "Missing",
+      "chapter": "25 - Equipment/Furnishings",
+      "part_name": "COFFEE MAKER",
+      "pn": "3510-0044-05",
+      "sn": "298296413"
+    },
+    {
+      "date": "21 July 2021",
+      "title": "Missing",
+      "chapter": "56 - Windows",
+      "part_name": "WINDSHIELD ASSY-F/O (USE 06283)",
+      "pn": "NP165331-2",
+      "sn": "16168H5450"
+    },
+    {
+      "date": "28 September 2021",
+      "title": "Missing",
+      "chapter": "25 - Equipment/Furnishings",
+      "part_name": "FIRST AID KIT-EASYJET",
+      "pn": "K0000000290",
+      "sn": "3841"
+    },
+    {
+      "date": "29 September 2021",
+      "title": "Missing",
+      "chapter": "25 - Equipment/Furnishings",
+      "part_name": "DEFIBRILLATOR BATTERY PACK",
+      "pn": "DBP2013",
+      "sn": "440014316"
+    },
+    {
+      "date": "31 August 2022",
+      "title": "Missing",
+      "chapter": "29 - Hydraulic Power",
+      "part_name": "SWITCH-PRESSURE",
+      "pn": "450-1-3100-00",
+      "sn": "16480"
+    },
+    {
+      "date": "07 September 2022",
+      "title": "Missing",
+      "chapter": "29 - Hydraulic Power",
+      "part_name": "VALVE ASSY-RELIEF",
+      "pn": "70400",
+      "sn": "36246"
+    },
+    {
+      "date": "11 October 2022",
+      "title": "Missing",
+      "chapter": "33 - Lights",
+      "part_name": "LIGHT ASSY-NAVIGATION,REAR DUAL",
+      "pn": "2LA456241-00",
+      "sn": "3355338"
+    },
+    {
+      "date": "04 November 2022",
+      "title": "Fraudulent FAA 8130-3",
+      "chapter": "Various",
+      "part_name": "Receptacle",
+      "pn": "NSA55135-001",
+      "sn": "N/A"
+    },
+    {
+      "date": "13 December 2022",
+      "title": "Missing",
+      "chapter": "24 - Electrical Power",
+      "part_name": "Main Battery",
+      "pn": "2758",
+      "sn": "X02305"
+    },
+    {
+      "date": "03 January 2023",
+      "title": "Missing",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Pin (Torque Link Apex)",
+      "pn": "D64433",
+      "sn": "RD14656597"
+    },
+    {
+      "date": "24 February 2023",
+      "title": "Fraudulent FAA 8130-3",
+      "chapter": "71 - Powerplant",
+      "part_name": "Compressor",
+      "pn": "23033193",
+      "sn": "90373"
+    },
+    {
+      "date": "21 March 2023",
+      "title": "Missing",
+      "chapter": "25 - Equipment/Furnishings",
+      "part_name": "DEFIBRILLATOR BATTERY PACK",
+      "pn": "DBP2013",
+      "sn": "440026926"
+    },
+    {
+      "date": "22 June 2023",
+      "title": "Lost in transit",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Steering Sleeve",
+      "pn": "162A1405-6",
+      "sn": "NMC2054"
+    },
+    {
+      "date": "17 July 2023",
+      "title": "Fraudulent TSO markings",
+      "chapter": "",
+      "part_name": "Amsafe Cargo Net",
+      "pn": "AC10-01530E0",
+      "sn": "202110-JSL-19846-1304"
+    },
+    {
+      "date": "04 August 2023",
+      "title": "AOG Technics - Fraudulent EASA Form 1s / FAA 8130-3s",
+      "chapter": "Various",
+      "part_name": "Various",
+      "pn": "Various",
+      "sn": "Various"
+    },
+    {
+      "date": "15 August 2023",
+      "title": "Lost in transit",
+      "chapter": "71 - Powerplant",
+      "part_name": "Dual Oil Pressure Sensor",
+      "pn": "4951695",
+      "sn": "10899931"
+    },
+    {
+      "date": "04 October 2023",
+      "title": "Missing",
+      "chapter": "25 - Equipment/Furnishings",
+      "part_name": "DEFIBRILLATOR KIT",
+      "pn": "EZE256-0192-001",
+      "sn": "400051227"
+    },
+    {
+      "date": "04 October 2023",
+      "title": "Missing",
+      "chapter": "25 - Equipment/Furnishings",
+      "part_name": "SEAT-TRIPLE",
+      "pn": "855205-406-00",
+      "sn": "000303621"
+    },
+    {
+      "date": "04 October 2023",
+      "title": "Missing",
+      "chapter": "25 - Equipment/Furnishings",
+      "part_name": "SEAT-TRIPLE",
+      "pn": "858397-416-00",
+      "sn": "000303679"
+    },
+    {
+      "date": "27 November 2023",
+      "title": "Stolen",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Tyre",
+      "pn": "APS01337",
+      "sn": "223NH090"
+    },
+    {
+      "date": "27 November 2023",
+      "title": "Stolen",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Tyre",
+      "pn": "APS06017",
+      "sn": "523YS055"
+    },
+    {
+      "date": "27 November 2023",
+      "title": "Stolen",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Tyre",
+      "pn": "APS06017",
+      "sn": "523YS054"
+    },
+    {
+      "date": "27 November 2023",
+      "title": "Stolen",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Tyre",
+      "pn": "APR05101",
+      "sn": "Z216B066"
+    },
+    {
+      "date": "27 November 2023",
+      "title": "Stolen",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Tyre",
+      "pn": "APR05145",
+      "sn": "6236C558"
+    },
+    {
+      "date": "27 November 2023",
+      "title": "Stolen",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Tyre",
+      "pn": "APR05145",
+      "sn": "6236C559"
+    },
+    {
+      "date": "27 November 2023",
+      "title": "Stolen",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Tyre",
+      "pn": "APR05145",
+      "sn": "6236C555"
+    },
+    {
+      "date": "27 November 2023",
+      "title": "Stolen",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Tyre",
+      "pn": "APR05145",
+      "sn": "6236C444"
+    },
+    {
+      "date": "27 November 2023",
+      "title": "Stolen",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Tyre",
+      "pn": "APR05145",
+      "sn": "6236C553"
+    },
+    {
+      "date": "27 November 2023",
+      "title": "Stolen",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Tyre",
+      "pn": "APR05145",
+      "sn": "6236C572"
+    },
+    {
+      "date": "27 November 2023",
+      "title": "Stolen",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Tyre",
+      "pn": "APR05145",
+      "sn": "6236C554"
+    },
+    {
+      "date": "27 November 2023",
+      "title": "Stolen",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Tyre",
+      "pn": "APR05145",
+      "sn": "6236C476"
+    },
+    {
+      "date": "27 November 2023",
+      "title": "Stolen",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Tyre",
+      "pn": "APR05145",
+      "sn": "8196C339"
+    },
+    {
+      "date": "27 November 2023",
+      "title": "Stolen",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Tyre",
+      "pn": "APR05145",
+      "sn": "X216C795"
+    },
+    {
+      "date": "27 November 2023",
+      "title": "Stolen",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Tyre",
+      "pn": "APR05145",
+      "sn": "Z216C968"
+    },
+    {
+      "date": "27 November 2023",
+      "title": "Stolen",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Tyre",
+      "pn": "APR05145",
+      "sn": "Y216CB76"
+    },
+    {
+      "date": "27 November 2023",
+      "title": "Stolen",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Tyre",
+      "pn": "APR06600",
+      "sn": "X14LJ183"
+    },
+    {
+      "date": "27 November 2023",
+      "title": "Stolen",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Tyre",
+      "pn": "APR06600",
+      "sn": "222LJ122"
+    },
+    {
+      "date": "27 November 2023",
+      "title": "Stolen",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Tyre",
+      "pn": "APR06600",
+      "sn": "222LJ215"
+    },
+    {
+      "date": "27 November 2023",
+      "title": "Stolen",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Tyre",
+      "pn": "APS06015",
+      "sn": "623YC007"
+    },
+    {
+      "date": "27 November 2023",
+      "title": "Stolen",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Tyre",
+      "pn": "APS06015",
+      "sn": "623YC017"
+    },
+    {
+      "date": "27 November 2023",
+      "title": "Stolen",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Tyre",
+      "pn": "APS06015",
+      "sn": "623YC014"
+    },
+    {
+      "date": "27 November 2023",
+      "title": "Stolen",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Tyre",
+      "pn": "APS06015",
+      "sn": "623YC102"
+    },
+    {
+      "date": "06 December 2023",
+      "title": "Lost in transit",
+      "chapter": "Engine - Fuel & Control",
+      "part_name": "Electronic Control Unit",
+      "pn": "1853M33P06",
+      "sn": "LMDN7500"
+    },
+    {
+      "date": "18 January 2024",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "Powerplant",
+      "part_name": "Continental Engine",
+      "pn": "O-470-R",
+      "sn": "84258-3-R"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "49 - Auxillary Power Unit",
+      "part_name": "MODULE ASSY-LUBE",
+      "pn": "4131020-4",
+      "sn": "6527"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "73 - Engine - Fuel & Control",
+      "part_name": "FUEL SPRAY NOZZLE",
+      "pn": "6120066E03",
+      "sn": "PAT57A24"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "73 - Engine - Fuel & Control",
+      "part_name": "FUEL SPRAY NOZZLE",
+      "pn": "6120066E03",
+      "sn": "PAT57A32"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "73 - Engine - Fuel & Control",
+      "part_name": "FUEL SPRAY NOZZLE",
+      "pn": "6120066E03",
+      "sn": "PAT57A01"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "73 - Engine - Fuel & Control",
+      "part_name": "FUEL SPRAY NOZZLE",
+      "pn": "6120066E03",
+      "sn": "PAT56A99"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "73 - Engine - Fuel & Control",
+      "part_name": "FUEL SPRAY NOZZLE",
+      "pn": "6120066E03",
+      "sn": "PAT56A93"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "73 - Engine - Fuel & Control",
+      "part_name": "FUEL SPRAY NOZZLE",
+      "pn": "6120066E03",
+      "sn": "PAT56A94"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "73 - Engine - Fuel & Control",
+      "part_name": "FUEL SPRAY NOZZLE",
+      "pn": "6120066E03",
+      "sn": "PAT56A97"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "73 - Engine - Fuel & Control",
+      "part_name": "FUEL SPRAY NOZZLE",
+      "pn": "6120066E03",
+      "sn": "PAT29F66"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "21 - Air conditioning and Pressurisation",
+      "part_name": "OZONE CONVERTER",
+      "pn": "3962A0000K01",
+      "sn": "3962A00LI000215"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "26 - Fire Protection",
+      "part_name": "HAFEX - FIRE EXTINGUISHER-PORTABLE",
+      "pn": "P3APP003010A",
+      "sn": "20452"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "38 - Water / Waste",
+      "part_name": "VALVE ASSY-WASTE WATER DRAIN",
+      "pn": "MAN STORM Closure FRH340003H",
+      "sn": "M0650VD1008"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "23 - Communications",
+      "part_name": "IPRAM A319/A320",
+      "pn": "MAN STORM Closure Z163H7J1Y312",
+      "sn": "N/A"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "33 - Lights",
+      "part_name": "BATTERY PACK EPSU",
+      "pn": "Storm BFS Closure ABS3214-30",
+      "sn": "84130"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "33 - Lights",
+      "part_name": "BATTERY PACK EPSU",
+      "pn": "Storm BFS Closure ABS3214-30",
+      "sn": "65763"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "33 - Lights",
+      "part_name": "BATTERY PACK EPSU",
+      "pn": "Storm BFS Closure ABS3214-30",
+      "sn": "66016"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "32 - Landing Gear",
+      "part_name": "PIN (TRANSFER BLOCK)",
+      "pn": "201056885",
+      "sn": "10BEV86996016"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "77 - Engine Indicating",
+      "part_name": "SENSOR ASSY-N2 SPEED",
+      "pn": "320-549-004-0",
+      "sn": "YJ197414"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "32 - Landing Gear",
+      "part_name": "TACHOMETER",
+      "pn": "C20105000-2",
+      "sn": "58568"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "23 - Communications",
+      "part_name": "HANDSET ASSY-CABIN",
+      "pn": "89-01-07125",
+      "sn": "158240"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "38 - Water / Waste",
+      "part_name": "TOILET ASSY (LH)",
+      "pn": "14330-004C1",
+      "sn": "O566"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "46 - Information Systems",
+      "part_name": "TOUGHPAD MK 1",
+      "pn": "FZG1AAKFECE",
+      "sn": "4CTCA62732"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "78 - Engine Exhaust",
+      "part_name": "ACTUATOR-HYDRAULIC DOOR",
+      "pn": "321-400-705-0",
+      "sn": "15129"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "38 - Water / Waste",
+      "part_name": "TRANSMITTER ASSY-WASTE TANK LEVEL",
+      "pn": "14403-003C",
+      "sn": "L1314-0006"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "38 - Water / Waste",
+      "part_name": "VALVE ASSY-WASTE WATER DRAIN",
+      "pn": "FRH340003H",
+      "sn": "UNK0010MSN3979"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "35 - Oxygen",
+      "part_name": "SUPPLEMENTARY MEDKIT (SMK) UPGRADED",
+      "pn": "K0000000289R",
+      "sn": "4351"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "52 - Doors",
+      "part_name": "VALVE ASSY-MANUAL SELECTOR",
+      "pn": "S4-3400900-01",
+      "sn": "O5583"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "35 - Oxygen",
+      "part_name": "PORTABLE OXYGEN CYLINDER",
+      "pn": "5500B1ABF23A",
+      "sn": "P10040288"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "32 - Landing Gear",
+      "part_name": "BSCU-BRAKING & STEERING CONTROL UNIT",
+      "pn": "E21327007",
+      "sn": "4699"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "49 - Auxillary Power Unit",
+      "part_name": "MOTOR ASSY-STARTER APU",
+      "pn": "2704506-5",
+      "sn": "2690"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "33 - Lights",
+      "part_name": "LIGHT ASSY-TAXI LED",
+      "pn": "2LA456292-01",
+      "sn": "2945236"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "35 - Oxygen",
+      "part_name": "PORTABLE LIGHTWEIGHT OXYGEN CYLINDER",
+      "pn": "AV2014589",
+      "sn": "A623B7020"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "35 - Oxygen",
+      "part_name": "PORTABLE OXYGEN CYLINDER",
+      "pn": "5500B1ABF23A",
+      "sn": "P10120870"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "26 - Fire Protection",
+      "part_name": "SUPPLEMENTARY MEDKIT (SMK) UPGRADED",
+      "pn": "K0000000289R",
+      "sn": "5270"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "36 - Pneumatic",
+      "part_name": "VALVE ASSY-FAN AIR,BODY",
+      "pn": "70649A010002",
+      "sn": "70649-05040"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "25 - Equipment/Furnishings",
+      "part_name": "SUPPLEMENTARY MEDKIT (SMK) UPGRADED",
+      "pn": "K0000000289R",
+      "sn": "4332"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "35 - Oxygen",
+      "part_name": "PORTABLE OXYGEN CYLINDER",
+      "pn": "5500B1ABF23A",
+      "sn": "P14120038"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "33 - Lights",
+      "part_name": "BATTERY PACK EPSU",
+      "pn": "3214-31",
+      "sn": "112581"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "31 - Indicating / Recording System",
+      "part_name": "PRINTER ASSY-MULTI USE",
+      "pn": "8055515-4501",
+      "sn": "PTA45B-10190"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "49 - Auxillary Power Unit",
+      "part_name": "VALVE ASSY-LOAD CONTROL",
+      "pn": "3291432-2",
+      "sn": "1362"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "33 - Lights",
+      "part_name": "BATTERY PACK EPSU",
+      "pn": "ABS3214-30",
+      "sn": "76581"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "35 - Oxygen",
+      "part_name": "PORTABLE LIGHTWEIGHT OXYGEN CYLINDER",
+      "pn": "AV2014589",
+      "sn": "A62C79039"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "35 - Oxygen",
+      "part_name": "Portable Oxygen Cylinder",
+      "pn": "5500B1ABF23A",
+      "sn": "806884"
+    },
+    {
+      "date": "30 September 2024",
+      "title": "Missing",
+      "chapter": "74 - Ignition",
+      "part_name": "IGNITION EXCITER",
+      "pn": "513610-4",
+      "sn": "UNLEK767"
+    },
+    {
+      "date": "10 October 2024",
+      "title": "Stolen in unfinished condition pre-part marking/serialisation",
+      "chapter": "71 - Powerplant",
+      "part_name": "Boroscope Soleplate HP Compressor",
+      "pn": "NPX1760",
+      "sn": "N/A"
+    },
+    {
+      "date": "10 October 2024",
+      "title": "Stolen in unfinished condition pre-part marking/serialisation",
+      "chapter": "71 - Powerplant",
+      "part_name": "Soleplate HP6",
+      "pn": "NQF005427",
+      "sn": "N/A"
+    },
+    {
+      "date": "10 October 2024",
+      "title": "Stolen in unfinished condition pre-part marking/serialisation",
+      "chapter": "71 - Powerplant",
+      "part_name": "Soleplate HP3",
+      "pn": "NQF005428",
+      "sn": "N/A"
+    },
+    {
+      "date": "10 October 2024",
+      "title": "Stolen in unfinished condition pre-part marking/serialisation",
+      "chapter": "71 - Powerplant",
+      "part_name": "Anti-icing Soleplate",
+      "pn": "NQF005433",
+      "sn": "N/A"
+    },
+    {
+      "date": "10 October 2024",
+      "title": "Stolen in unfinished condition pre-part marking/serialisation",
+      "chapter": "71 - Powerplant",
+      "part_name": "N/A",
+      "pn": "77157687",
+      "sn": "N/A"
+    },
+    {
+      "date": "10 October 2024",
+      "title": "Stolen in unfinished condition pre-part marking/serialisation",
+      "chapter": "71 - Powerplant",
+      "part_name": "Anti-Fret Plate",
+      "pn": "BRR12450",
+      "sn": "N/A"
+    },
+    {
+      "date": "10 October 2024",
+      "title": "Stolen in unfinished condition pre-part marking/serialisation",
+      "chapter": "71 - Powerplant",
+      "part_name": "Balance Weight",
+      "pn": "BRR14806",
+      "sn": "N/A"
+    },
+    {
+      "date": "10 October 2024",
+      "title": "Stolen in unfinished condition pre-part marking/serialisation",
+      "chapter": "71 - Powerplant",
+      "part_name": "Stage 9 Flange",
+      "pn": "BRR23871",
+      "sn": "N/A"
+    },
+    {
+      "date": "11 October 2024",
+      "title": "Stolen",
+      "chapter": "33 - Lights",
+      "part_name": "LIGHT ASSY-TAXI LED",
+      "pn": "2LA456292-01",
+      "sn": "2945236"
+    },
+    {
+      "date": "11 October 2024",
+      "title": "Stolen",
+      "chapter": "35 - Oxygen",
+      "part_name": "PORTABLE LIGHTWEIGHT OXYGEN CYLINDER",
+      "pn": "AV2014589",
+      "sn": "A623B7020"
+    },
+    {
+      "date": "11 October 2024",
+      "title": "Stolen",
+      "chapter": "49 - Auxillary Power Unit",
+      "part_name": "MOTOR ASSY-STARTER APU",
+      "pn": "2704506-5",
+      "sn": "2690"
+    },
+    {
+      "date": "11 October 2024",
+      "title": "Stolen",
+      "chapter": "33 - Lights",
+      "part_name": "BATTERY PACK EPSU",
+      "pn": "3214-31",
+      "sn": "112581"
+    },
+    {
+      "date": "11 October 2024",
+      "title": "Stolen",
+      "chapter": "35 - Oxygen",
+      "part_name": "PORTABLE OXYGEN CYLINDER",
+      "pn": "5500B1ABF23A",
+      "sn": "P10120870"
+    },
+    {
+      "date": "11 October 2024",
+      "title": "Stolen",
+      "chapter": "35 - Oxygen",
+      "part_name": "PORTABLE OXYGEN CYLINDER",
+      "pn": "5500B1ABF23A",
+      "sn": "P14120038"
+    },
+    {
+      "date": "11 October 2024",
+      "title": "Stolen",
+      "chapter": "31 - Indicating / Recording System",
+      "part_name": "PRINTER ASSY-MULTI USE",
+      "pn": "8055515-4501",
+      "sn": "PTA45B-10190"
+    },
+    {
+      "date": "11 October 2024",
+      "title": "Stolen",
+      "chapter": "32 - Landing Gear",
+      "part_name": "BSCU-BRAKING & STEERING CONTROL UNIT",
+      "pn": "E21327007",
+      "sn": "4699"
+    },
+    {
+      "date": "11 October 2024",
+      "title": "Stolen",
+      "chapter": "25 - Equipment/Furnishings",
+      "part_name": "SUPPLEMENTARY MEDKIT (SMK) UPGRADED",
+      "pn": "K0000000289R",
+      "sn": "4332"
+    },
+    {
+      "date": "11 October 2024",
+      "title": "Stolen",
+      "chapter": "49 - Auxillary Power Unit",
+      "part_name": "VALVE ASSY-LOAD CONTROL",
+      "pn": "3291432-2",
+      "sn": "1362"
+    },
+    {
+      "date": "11 October 2024",
+      "title": "Stolen",
+      "chapter": "35 - Oxygen",
+      "part_name": "PORTABLE OXYGEN CYLINDER",
+      "pn": "5500B1ABF23A",
+      "sn": "P10040288"
+    },
+    {
+      "date": "11 October 2024",
+      "title": "Stolen",
+      "chapter": "36 - Pneumatic",
+      "part_name": "VALVE ASSY-FAN AIR,BODY",
+      "pn": "70649A010002",
+      "sn": "70649-05040"
+    },
+    {
+      "date": "11 October 2024",
+      "title": "Stolen",
+      "chapter": "33 - Lights",
+      "part_name": "BATTERY PACK EPSU",
+      "pn": "ABS3214-30",
+      "sn": "76581"
+    },
+    {
+      "date": "11 October 2024",
+      "title": "Stolen",
+      "chapter": "25 - Equipment/Furnishings",
+      "part_name": "SUPPLEMENTARY MEDKIT (SMK) UPGRADED",
+      "pn": "K0000000289R",
+      "sn": "4351"
+    },
+    {
+      "date": "11 October 2024",
+      "title": "Stolen",
+      "chapter": "25 - Equipment/Furnishings",
+      "part_name": "SUPPLEMENTARY MEDKIT (SMK) UPGRADED",
+      "pn": "K0000000289R",
+      "sn": "5270"
+    },
+    {
+      "date": "11 October 2024",
+      "title": "Stolen",
+      "chapter": "52 - Doors",
+      "part_name": "VALVE ASSY-MANUAL SELECTOR",
+      "pn": "S4-3400900-01",
+      "sn": "O5583"
+    },
+    {
+      "date": "21 October 2024",
+      "title": "Missing",
+      "chapter": "53 - Fuselage",
+      "part_name": "Data Plate",
+      "pn": "NSA9117-70",
+      "sn": "MSN 6267"
+    },
+    {
+      "date": "23 Janaury 2025",
+      "title": "Missing",
+      "chapter": "32 - Landing Gear",
+      "part_name": "BRAKE ASSY-MLG",
+      "pn": "2-1684",
+      "sn": "A1319"
+    },
+    {
+      "date": "23 Janaury 2025",
+      "title": "Missing",
+      "chapter": "32 - Landing Gear",
+      "part_name": "WHEEL ASSY-MLG",
+      "pn": "3-1530-2",
+      "sn": "9884"
+    },
+    {
+      "date": "10 February 2025",
+      "title": "Stolen",
+      "chapter": "31 - Indicating / Recording System",
+      "part_name": "Unit Adaptor Flight Display",
+      "pn": "822-3250-201",
+      "sn": "4RFKM0"
+    },
+    {
+      "date": "10 February 2025",
+      "title": "Stolen",
+      "chapter": "31 - Indicating / Recording System",
+      "part_name": "Unit Graphic Generator",
+      "pn": "822-3176-201",
+      "sn": "4VY9NC"
+    },
+    {
+      "date": "11 February 2025",
+      "title": "Missing",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Sensor Assy - Proximity",
+      "pn": "8-933-01",
+      "sn": "A770083"
+    },
+    {
+      "date": "11 February 2025",
+      "title": "Missing",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Pin (Torque Link Apex)",
+      "pn": "D68797",
+      "sn": "12JL537917"
+    },
+    {
+      "date": "26 February 2025",
+      "title": "Missing",
+      "chapter": "21 - Air conditioning and Pressurisation",
+      "part_name": "Check Valve",
+      "pn": "1298A0000-01",
+      "sn": "1298-26763"
+    },
+    {
+      "date": "26 February 2025",
+      "title": "Missing",
+      "chapter": "38 - Water / Waste",
+      "part_name": "Valve Assy",
+      "pn": "HTE4918",
+      "sn": "32165014"
+    },
+    {
+      "date": "05 March 2025",
+      "title": "Fraudulent CAA Form 1 / 8130-3 / EASA Form 1",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Brake Unit",
+      "pn": "5014198",
+      "sn": "7262"
+    },
+    {
+      "date": "20 March 2025",
+      "title": "Missing",
+      "chapter": "29 - Hydraulic Power",
+      "part_name": "Attenuator",
+      "pn": "900120",
+      "sn": "0692"
+    },
+    {
+      "date": "31 March 2025",
+      "title": "Missing",
+      "chapter": "29 - Hydraulic Power",
+      "part_name": "Valve Assy-Drain",
+      "pn": "C82LL0010",
+      "sn": "26004"
+    },
+    {
+      "date": "01 April 2025",
+      "title": "Missing",
+      "chapter": "33 - Lights",
+      "part_name": "Light Assy-Logo",
+      "pn": "1X2005097-00",
+      "sn": "2551507"
+    },
+    {
+      "date": "17 April 2025",
+      "title": "Missing",
+      "chapter": "34 - Navigation",
+      "part_name": "Sensor Total Temp",
+      "pn": "102AU1AF",
+      "sn": "A68108"
+    },
+    {
+      "date": "17 April 2025",
+      "title": "Missing",
+      "chapter": "52 - Doors",
+      "part_name": "Access hatch",
+      "pn": "145-32234-401",
+      "sn": "SA1247"
+    },
+    {
+      "date": "29 April 2025",
+      "title": "Missing",
+      "chapter": "25 - Equipment/Furnishings",
+      "part_name": "Container-Oxygen, 2 mask - Lav",
+      "pn": "22C15L150460009",
+      "sn": "BEHK-1078"
+    },
+    {
+      "date": "29 April 2025",
+      "title": "Missing",
+      "chapter": "25 - Equipment/Furnishings",
+      "part_name": "Container-Oxygen, 2 mask - Lav",
+      "pn": "22C15L150460009",
+      "sn": "A8790E001"
+    },
+    {
+      "date": "29 April 2025",
+      "title": "Missing",
+      "chapter": "25 - Equipment/Furnishings",
+      "part_name": "Container-Oxygen, 2 mask - Lav",
+      "pn": "22C15L150460009",
+      "sn": "A8790E002"
+    },
+    {
+      "date": "01 May 2025",
+      "title": "Missing",
+      "chapter": "29 - Hydraulic Power",
+      "part_name": "Valve Assy-Drain",
+      "pn": "C82LL0010",
+      "sn": "25482"
+    },
+    {
+      "date": "13 May 2025",
+      "title": "Missing",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Pin (Torque Link Apex)",
+      "pn": "D64433",
+      "sn": "14JL944337"
+    },
+    {
+      "date": "21 May 2025",
+      "title": "Missing",
+      "chapter": "31 - Indicating / Recording System",
+      "part_name": "OBRM",
+      "pn": "50E009-2235302",
+      "sn": "00006192656"
+    },
+    {
+      "date": "21 May 2025",
+      "title": "Missing",
+      "chapter": "31 - Indicating / Recording System",
+      "part_name": "OBRM",
+      "pn": "50E009-2235302",
+      "sn": "350E009-2235302"
+    },
+    {
+      "date": "27 May 2025",
+      "title": "Missing",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Sensor Assy - Proximity",
+      "pn": "8-933-01",
+      "sn": "A962387"
+    },
+    {
+      "date": "30 May 2025",
+      "title": "Missing",
+      "chapter": "25 - Equipment/Furnishings",
+      "part_name": "Megaphone",
+      "pn": "A3-06-1402",
+      "sn": "30074"
+    },
+    {
+      "date": "30 May 2025",
+      "title": "Missing",
+      "chapter": "25 - Equipment/Furnishings",
+      "part_name": "Megaphone",
+      "pn": "ACREM1A",
+      "sn": "29377"
+    },
+    {
+      "date": "30 May 2025",
+      "title": "Missing",
+      "chapter": "25 - Equipment/Furnishings",
+      "part_name": "Megaphone",
+      "pn": "ACREM1A",
+      "sn": "15570"
+    },
+    {
+      "date": "30 May 2025",
+      "title": "Missing",
+      "chapter": "25 - Equipment/Furnishings",
+      "part_name": "Megaphone",
+      "pn": "A3-06-1402",
+      "sn": "52567"
+    },
+    {
+      "date": "11 June 2025",
+      "title": "Missing",
+      "chapter": "25 - Equipment/Furnishings",
+      "part_name": "ENCODED AIM FOR FIXED ELT",
+      "pn": "01N63736",
+      "sn": "08492724-UNK"
+    },
+    {
+      "date": "24 June 2025",
+      "title": "Missing",
+      "chapter": "35 - Oxygen",
+      "part_name": "PORTABLE LIGHTWEIGHT OXYGEN CYLINDER",
+      "pn": "AV2014589",
+      "sn": "A623BC005"
+    },
+    {
+      "date": "14 July 2025",
+      "title": "Missing",
+      "chapter": "75 - Bleed Air",
+      "part_name": "Actuator - Ballscrew",
+      "pn": "121664-8",
+      "sn": "YG489725"
+    },
+    {
+      "date": "21 July 2025",
+      "title": "Missing",
+      "chapter": "32 - Landing Gear",
+      "part_name": "SENSOR ASSY-PROXIMITY",
+      "pn": "8-933-01",
+      "sn": "UNK0138MSN7067"
+    },
+    {
+      "date": "21 July 2025",
+      "title": "Missing",
+      "chapter": "23 - Communications",
+      "part_name": "CAM-CABIN ASSIGNMENT MODULE",
+      "pn": "Z054H001Y150",
+      "sn": "054H00011199"
+    },
+    {
+      "date": "21 July 2025",
+      "title": "Missing",
+      "chapter": "23 - Communications",
+      "part_name": "HANDSET ASSY-CABIN",
+      "pn": "N40-1B20230-102",
+      "sn": "506514"
+    },
+    {
+      "date": "21 July 2025",
+      "title": "Missing",
+      "chapter": "25 - Equipment/Furnishings",
+      "part_name": "OVEN ASSY-CONVECTION",
+      "pn": "4313100-01-6600",
+      "sn": "N09040088010131"
+    },
+    {
+      "date": "21 July 2025",
+      "title": "Missing",
+      "chapter": "31 - Indicating / Recording System",
+      "part_name": "CARD-COMPACT FLASH 16GB",
+      "pn": "TS16GCF1000",
+      "sn": "I17436-0373"
+    },
+    {
+      "date": "25 July 2025",
+      "title": "Missing",
+      "chapter": "28 - Fuel",
+      "part_name": "COUPLING - REFUEL",
+      "pn": "725185",
+      "sn": "25145059"
+    },
+    {
+      "date": "25 July 2025",
+      "title": "Missing",
+      "chapter": "36 - Pneumatic",
+      "part_name": "TLT THERMOSTAT SOLENOID",
+      "pn": "341F020000",
+      "sn": "11403"
+    },
+    {
+      "date": "31 July 2025",
+      "title": "Missing",
+      "chapter": "32 - Landing Gear",
+      "part_name": "SENSOR ASSY-PROXIMITY",
+      "pn": "8-933-01",
+      "sn": "A82644"
+    },
+    {
+      "date": "01 August 2025",
+      "title": "Missing",
+      "chapter": "52 - Doors",
+      "part_name": "Latch-Door, Center",
+      "pn": "AR4754-1",
+      "sn": "1092014"
+    },
+    {
+      "date": "01 August 2025",
+      "title": "Missing",
+      "chapter": "27 - Flight Controls",
+      "part_name": "Servo Assy-Inbd Spoiler Control",
+      "pn": "31077-211",
+      "sn": "25267"
+    },
+    {
+      "date": "01 August 2025",
+      "title": "Missing",
+      "chapter": "23 - Communications",
+      "part_name": "CAM-CABIN ASSIGNMENT MODULE",
+      "pn": "Z054H001Y160",
+      "sn": "054H00013541"
+    },
+    {
+      "date": "01 August 2025",
+      "title": "Missing",
+      "chapter": "25 - Equipment/Furnishings",
+      "part_name": "ENCODED AIM FOR FIXED ELT",
+      "pn": "04N62715",
+      "sn": "18073947-UNK"
+    },
+    {
+      "date": "01 August 2025",
+      "title": "Missing",
+      "chapter": "25 - Equipment/Furnishings",
+      "part_name": "ENCODED AIM FOR FIXED ELT",
+      "pn": "04N62715",
+      "sn": "13458737-UNK"
+    },
+    {
+      "date": "01 August 2025",
+      "title": "Missing",
+      "chapter": "25 - Equipment/Furnishings",
+      "part_name": "Kannad ELT Dongle",
+      "pn": "S1820514-04",
+      "sn": "TM0000246313"
+    },
+    {
+      "date": "01 August 2025",
+      "title": "Missing",
+      "chapter": "23 - Communications",
+      "part_name": "IPRAM A319/A320",
+      "pn": "Z163H007T302",
+      "sn": "163H00003605"
+    },
+    {
+      "date": "08 August 2025",
+      "title": "Missing",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Pin (Transfer Block)",
+      "pn": "201056885",
+      "sn": "UNK-R13604817-19229"
+    },
+    {
+      "date": "20 August 2025",
+      "title": "Stolen",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Lining - Cerametallic",
+      "pn": "59002170-200",
+      "sn": "Batch # - 0011802208"
+    },
+    {
+      "date": "20 August 2025",
+      "title": "Stolen",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Lining - Cerametallic",
+      "pn": "59002170-225",
+      "sn": "Batch # - 0011818097"
+    },
+    {
+      "date": "20 August 2025",
+      "title": "Stolen",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Lining - Cerametallic",
+      "pn": "59002170-275",
+      "sn": "Batch # - 0011802222"
+    },
+    {
+      "date": "27 August 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "61 - Propeller / Propulsors",
+      "part_name": "Aircraft Propeller",
+      "pn": "B510",
+      "sn": "03 068 902"
+    },
+    {
+      "date": "27 August 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "61 - Propeller / Propulsors",
+      "part_name": "Aircraft Propeller",
+      "pn": "V510",
+      "sn": "03 068 947"
+    },
+    {
+      "date": "01 September 2025",
+      "title": "Missing",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Pin (Transfer Block)",
+      "pn": "201056885",
+      "sn": "23BEV160059036"
+    },
+    {
+      "date": "04 September 2025",
+      "title": "Stolen",
+      "chapter": "36 - Pneumatic",
+      "part_name": "PRV-VALVE-BLEED PRESSURE REGULATING",
+      "pn": "6774G010000",
+      "sn": "6774-08386"
+    },
+    {
+      "date": "04 September 2025",
+      "title": "Stolen",
+      "chapter": "25 - Equipment/Furnishings",
+      "part_name": "SUPPLEMENTARY MEDKIT (SMK) UPGRADED",
+      "pn": "K0000000289R",
+      "sn": "5014"
+    },
+    {
+      "date": "04 September 2025",
+      "title": "Stolen",
+      "chapter": "26 - Fire Protection",
+      "part_name": "DETECTOR ASSY-SMOKE, LAVATORY",
+      "pn": "PPC1200-00",
+      "sn": "970"
+    },
+    {
+      "date": "04 September 2025",
+      "title": "Stolen",
+      "chapter": "33 - Lights",
+      "part_name": "BATTERY PACK EPSU",
+      "pn": "ABS3214-30",
+      "sn": "82137"
+    },
+    {
+      "date": "04 September 2025",
+      "title": "Stolen",
+      "chapter": "33 - Lights",
+      "part_name": "BATTERY PACK EPSU",
+      "pn": "3214-31",
+      "sn": "969876"
+    },
+    {
+      "date": "04 September 2025",
+      "title": "Stolen",
+      "chapter": "38 - Water / Waste",
+      "part_name": "HEATER ASSY-WATER",
+      "pn": "24E507009G03",
+      "sn": "N1535373"
+    },
+    {
+      "date": "04 September 2025",
+      "title": "Stolen",
+      "chapter": "24 - Electrical Power",
+      "part_name": "MAIN-BATTERY",
+      "pn": "2758",
+      "sn": "X04124"
+    },
+    {
+      "date": "08 September 2025",
+      "title": "Missing",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Actuator -DOOR, MLG",
+      "pn": "114122015",
+      "sn": "CH1510426"
+    },
+    {
+      "date": "22 September 2025",
+      "title": "Missing",
+      "chapter": "27 - Flight Controls",
+      "part_name": "Control Unit-Flaps",
+      "pn": "D27510043001AC",
+      "sn": "RF4569"
+    },
+    {
+      "date": "08 October 2025",
+      "title": "Missing",
+      "chapter": "25 - Equipment/Furnishings",
+      "part_name": "Triple Seat Set",
+      "pn": "855205-414-00",
+      "sn": "000117368"
+    },
+    {
+      "date": "08 October 2025",
+      "title": "Missing",
+      "chapter": "25 - Equipment/Furnishings",
+      "part_name": "Triple Seat Set",
+      "pn": "855205-414-00",
+      "sn": "2"
+    },
+    {
+      "date": "08 October 2025",
+      "title": "Missing",
+      "chapter": "25 - Equipment/Furnishings",
+      "part_name": "Triple Seat Set",
+      "pn": "855205-414-00",
+      "sn": "000210568"
+    },
+    {
+      "date": "15 October 2025",
+      "title": "Missing",
+      "chapter": "52 - Doors",
+      "part_name": "Control Unit - Cockpit Door",
+      "pn": "AR4709-11",
+      "sn": "9015571"
+    },
+    {
+      "date": "03 November 2025",
+      "title": "Missing",
+      "chapter": "",
+      "part_name": "Potentiometer",
+      "pn": "M2078-4-502",
+      "sn": "799"
+    },
+    {
+      "date": "03 November 2025",
+      "title": "Missing",
+      "chapter": "21 - Air conditioning and Pressurisation",
+      "part_name": "Pressurisation Control Box",
+      "pn": "25-8NF4417-83A",
+      "sn": "0298"
+    },
+    {
+      "date": "03 November 2025",
+      "title": "Missing",
+      "chapter": "23 - Communications",
+      "part_name": "RMU 850",
+      "pn": "7012100-825",
+      "sn": "01033156"
+    },
+    {
+      "date": "03 November 2025",
+      "title": "Missing",
+      "chapter": "34 - Navigation",
+      "part_name": "GPS Antenna",
+      "pn": "C1401-460",
+      "sn": "176979"
+    },
+    {
+      "date": "03 November 2025",
+      "title": "Missing",
+      "chapter": "34 - Navigation",
+      "part_name": "GPS Antenna",
+      "pn": "C1-401-220",
+      "sn": "152282"
+    },
+    {
+      "date": "05 November 2025",
+      "title": "Fraudulent FAA 8130-3",
+      "chapter": "61 - Propeller / Propulsors",
+      "part_name": "ATR Propeller Blade",
+      "pn": "R815505-6",
+      "sn": "FR2017020167RR"
+    },
+    {
+      "date": "05 November 2025",
+      "title": "Fraudulent FAA 8130-3",
+      "chapter": "61 - Propeller / Propulsors",
+      "part_name": "ATR Propeller Blade",
+      "pn": "R815505-6",
+      "sn": "FR2017020167RT"
+    },
+    {
+      "date": "05 November 2025",
+      "title": "Fraudulent FAA 8130-3",
+      "chapter": "61 - Propeller / Propulsors",
+      "part_name": "ATR Propeller Blade",
+      "pn": "R815505-6",
+      "sn": "FR201702016701"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "79861"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "79864"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "79866"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "79868"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "79869"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "79871"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "79874"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "79875"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "79878"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "79880"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "79882"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "79885"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "79888"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "79891"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "79894"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "79897"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "82880"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "82881"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "82882"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "82883"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "82884"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "82885"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "82886"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "82887"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "82888"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "82889"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "82890"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "82891"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "82892"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "82893"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "82894"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "80346"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "80347"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "80348"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "80349"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "80350"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "80351"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "80352"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "80353"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "80354"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "80355"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "80356"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "80357"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "80358"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "80359"
+    },
+    {
+      "date": "07 November 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "",
+      "part_name": "Filter Element",
+      "pn": "6942Q010",
+      "sn": "80360"
+    },
+    {
+      "date": "08 December 2025",
+      "title": "Missing",
+      "chapter": "31 - Indicating / Recording System",
+      "part_name": "CARD-COMPACT FLASH 16GB",
+      "pn": "TS16GCF1000",
+      "sn": "I17436-0138"
+    },
+    {
+      "date": "17 December 2025",
+      "title": "Missing",
+      "chapter": "23 - Communications",
+      "part_name": "IPRAM CARD",
+      "pn": "Z163H7J1Y312",
+      "sn": "163H89000068"
+    },
+    {
+      "date": "17 December 2025",
+      "title": "Missing",
+      "chapter": "23 - Communications",
+      "part_name": "IPRAM CARD",
+      "pn": "Z163H7J1Y300",
+      "sn": "163H89000189"
+    },
+    {
+      "date": "26 December 2025",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "79 - Oil",
+      "part_name": "Oil Cooler",
+      "pn": "D1443-10A",
+      "sn": "JM-1A-030441"
+    },
+    {
+      "date": "08 January 2026",
+      "title": "Missing",
+      "chapter": "25 - Equipment/Furnishings",
+      "part_name": "Slide Overwing Dual Lane",
+      "pn": "D31865-111",
+      "sn": "M12955"
+    },
+    {
+      "date": "02 February 2026",
+      "title": "Missing",
+      "chapter": "21 - Air conditioning and Pressurisation",
+      "part_name": "Switch Assy - Pressure",
+      "pn": "HTE690047",
+      "sn": "Q161801420"
+    },
+    {
+      "date": "03 February 2026",
+      "title": "Missing",
+      "chapter": "36 - Pneumatic",
+      "part_name": "IPCV",
+      "pn": "ER18000G01",
+      "sn": "UNK0089MSN7649"
+    },
+    {
+      "date": "26 February 2026",
+      "title": "Fraudulent FAA 8130-3",
+      "chapter": "",
+      "part_name": "Thermal Controller",
+      "pn": "NB0075-2760",
+      "sn": "L243280"
+    },
+    {
+      "date": "26 February 2026",
+      "title": "Fraudulent FAA 8130-3",
+      "chapter": "",
+      "part_name": "Thermal Controller",
+      "pn": "NB0075-2760",
+      "sn": "L243201"
+    },
+    {
+      "date": "17 March 2026",
+      "title": "Stolen",
+      "chapter": "72 - TURBINE/TURBOPROP ENGINE",
+      "part_name": "LPT Shaft",
+      "pn": "FW30433",
+      "sn": "BAEF6422A"
+    },
+    {
+      "date": "17 March 2026",
+      "title": "Stolen",
+      "chapter": "72 - TURBINE/TURBOPROP ENGINE",
+      "part_name": "LPT Stage 2 Rotor Disc Assy",
+      "pn": "FW16689",
+      "sn": "SETM08774/A"
+    },
+    {
+      "date": "17 March 2026",
+      "title": "Stolen",
+      "chapter": "72 - TURBINE/TURBOPROP ENGINE",
+      "part_name": "HPC Rear Rotor Shaft Assy",
+      "pn": "UL18114",
+      "sn": "MW0067138"
+    },
+    {
+      "date": "17 March 2026",
+      "title": "Stolen",
+      "chapter": "72 - TURBINE/TURBOPROP ENGINE",
+      "part_name": "LPT Stage 3 Rotor Disc",
+      "pn": "UL29031",
+      "sn": "SETY01683"
+    },
+    {
+      "date": "17 March 2026",
+      "title": "Stolen",
+      "chapter": "72 - TURBINE/TURBOPROP ENGINE",
+      "part_name": "IPC Stage 1 to 6 Rotor Shaft",
+      "pn": "UL30176",
+      "sn": "DN65325"
+    },
+    {
+      "date": "17 March 2026",
+      "title": "Stolen",
+      "chapter": "72 - TURBINE/TURBOPROP ENGINE",
+      "part_name": "HPT Rotor Disc",
+      "pn": "UL39767",
+      "sn": "LDRCZ15439"
+    },
+    {
+      "date": "17 March 2026",
+      "title": "Stolen",
+      "chapter": "72 - TURBINE/TURBOPROP ENGINE",
+      "part_name": "IPT Shaft",
+      "pn": "UL37571",
+      "sn": "BAEF4936"
+    },
+    {
+      "date": "17 March 2026",
+      "title": "Stolen",
+      "chapter": "33 - Lights",
+      "part_name": "Light Assy - Runway Turnoff",
+      "pn": "8000306Y00",
+      "sn": "685"
+    },
+    {
+      "date": "12 April 2026",
+      "title": "Stolen",
+      "chapter": "72 - TURBINE/TURBOPROP ENGINE",
+      "part_name": "Rear Mount, Support Bracket",
+      "pn": "UL17732",
+      "sn": "CQYU794"
+    },
+    {
+      "date": "23 April 2026",
+      "title": "Missing",
+      "chapter": "78 - Engine Exhaust",
+      "part_name": "Actuator - Junction Box",
+      "pn": "321-409-900-0",
+      "sn": "SCA12298"
+    },
+    {
+      "date": "06 May 2026",
+      "title": "Missing",
+      "chapter": "29 - Hydraulic Power",
+      "part_name": "Valve Assy - Drain",
+      "pn": "C82LL0010",
+      "sn": "30679"
+    },
+    {
+      "date": "06 May 2026",
+      "title": "Missing",
+      "chapter": "34 - Navigation",
+      "part_name": "TCAS Data Dump Card",
+      "pn": "EZYTCASDATA",
+      "sn": "FTM04 1"
+    },
+    {
+      "date": "13 May 2026",
+      "title": "Missing",
+      "chapter": "27 - Flight Controls",
+      "part_name": "Side Stick Controller",
+      "pn": "3012 1M05",
+      "sn": "CK00197"
+    },
+    {
+      "date": "14 May 2026",
+      "title": "Missing",
+      "chapter": "33 - Lights",
+      "part_name": "Light Assy Wingtop Nav LED Red (LH)",
+      "pn": "72303102 3",
+      "sn": "3198"
+    },
+    {
+      "date": "14 May 2026",
+      "title": "Missing",
+      "chapter": "26 - Fire Protection",
+      "part_name": "Extinguisher Fire, Portable",
+      "pn": "74 20",
+      "sn": "B071620"
+    },
+    {
+      "date": "03 June 2026",
+      "title": "Missing",
+      "chapter": "35 - Oxygen",
+      "part_name": "Container Oxygen, 2 Mask Aft Galley",
+      "pn": "22C15L240100009",
+      "sn": "BEHK 3104"
+    },
+    {
+      "date": "03 June 2026",
+      "title": "Missing",
+      "chapter": "35 - Oxygen",
+      "part_name": "Container Oxygen, 2 Mask Aft Galley",
+      "pn": "22C15L240100009",
+      "sn": "BEHK 4102"
+    },
+    {
+      "date": "04 June 2026",
+      "title": "Missing",
+      "chapter": "29 - Hydraulic Power",
+      "part_name": "Valve Assy - Check",
+      "pn": "ZCV64 12",
+      "sn": "14 0930 92C"
+    },
+    {
+      "date": "05 June 2026",
+      "title": "Missing",
+      "chapter": "27 - Flight Controls",
+      "part_name": "Trim Actuator",
+      "pn": "8236-3",
+      "sn": "5906"
+    },
+    {
+      "date": "21 June 2026",
+      "title": "Missing",
+      "chapter": "29 - Hydraulic Power",
+      "part_name": "Valve Assy - Drain",
+      "pn": "C82LL0010",
+      "sn": "26002"
+    },
+    {
+      "date": "14 July 2026",
+      "title": "Missing",
+      "chapter": "25 - Equipment/Furnishings",
+      "part_name": "Seat-Triple",
+      "pn": "858397-403-00",
+      "sn": "95650"
+    },
+    {
+      "date": "14 July 2026",
+      "title": "Missing",
+      "chapter": "25 - Equipment/Furnishings",
+      "part_name": "Seat-Triple",
+      "pn": "858397-403-00",
+      "sn": "107998"
+    },
+    {
+      "date": "28 July 2026",
+      "title": "Missing",
+      "chapter": "34 - Navigation",
+      "part_name": "Pitot Probe",
+      "pn": "0851MC",
+      "sn": "425360"
+    },
+    {
+      "date": "31 July 2026",
+      "title": "Missing",
+      "chapter": "23 - Communications",
+      "part_name": "Bracket assy - Support",
+      "pn": "98-01-07905",
+      "sn": "216778"
+    },
+    {
+      "date": "31 July 2026",
+      "title": "Missing",
+      "chapter": "23 - Communications",
+      "part_name": "Bracket assy - Support",
+      "pn": "98-01-07905",
+      "sn": "234365"
+    },
+    {
+      "date": "31 July 2026",
+      "title": "Missing",
+      "chapter": "23 - Communications",
+      "part_name": "Bracket assy - Support",
+      "pn": "98-01-07905",
+      "sn": "456863"
+    },
+    {
+      "date": "31 July 2026",
+      "title": "Missing",
+      "chapter": "23 - Communications",
+      "part_name": "Bracket assy - Support",
+      "pn": "98-01-07905",
+      "sn": "495515"
+    },
+    {
+      "date": "31 July 2026",
+      "title": "Missing",
+      "chapter": "23 - Communications",
+      "part_name": "Bracket assy - Support",
+      "pn": "98-01-07905",
+      "sn": "559314"
+    },
+    {
+      "date": "31 July 2026",
+      "title": "Missing",
+      "chapter": "23 - Communications",
+      "part_name": "Bracket assy - Support",
+      "pn": "98-01-07905",
+      "sn": "602275"
+    },
+    {
+      "date": "31 July 2026",
+      "title": "Missing",
+      "chapter": "23 - Communications",
+      "part_name": "Bracket assy - Support",
+      "pn": "98-01-07905",
+      "sn": "608238"
+    },
+    {
+      "date": "31 July 2026",
+      "title": "Missing",
+      "chapter": "23 - Communications",
+      "part_name": "Bracket assy - Support",
+      "pn": "98-01-07905",
+      "sn": "640052"
+    },
+    {
+      "date": "31 July 2026",
+      "title": "Missing",
+      "chapter": "23 - Communications",
+      "part_name": "Bracket assy - Support",
+      "pn": "98-01-07905",
+      "sn": "640090"
+    },
+    {
+      "date": "31 July 2026",
+      "title": "Missing",
+      "chapter": "23 - Communications",
+      "part_name": "Bracket assy - Support",
+      "pn": "98-01-07905",
+      "sn": "760567"
+    },
+    {
+      "date": "31 July 2026",
+      "title": "Missing",
+      "chapter": "23 - Communications",
+      "part_name": "Bracket assy - Support",
+      "pn": "98-01-07905",
+      "sn": "782875"
+    },
+    {
+      "date": "31 July 2026",
+      "title": "Missing",
+      "chapter": "23 - Communications",
+      "part_name": "Bracket assy - Support",
+      "pn": "98-01-07905",
+      "sn": "UNK0016MSN2782"
+    },
+    {
+      "date": "10 August 2026",
+      "title": "Missing",
+      "chapter": "33 - Lights",
+      "part_name": "Light Assy - LDG Retract",
+      "pn": "4315542",
+      "sn": "78400"
+    },
+    {
+      "date": "03 September 2026",
+      "title": "Missing",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Safran ATR Main Wheel",
+      "pn": "C20586120",
+      "sn": "14839"
+    },
+    {
+      "date": "03 September 2026",
+      "title": "Missing",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Safran ATR Main Wheel",
+      "pn": "C20586120",
+      "sn": "08634"
+    },
+    {
+      "date": "03 September 2026",
+      "title": "Missing",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Safran ATR Main Wheel",
+      "pn": "C20586120",
+      "sn": "08627"
+    },
+    {
+      "date": "03 September 2026",
+      "title": "Missing",
+      "chapter": "32 - Landing Gear",
+      "part_name": "Safran ATR Main Wheel",
+      "pn": "C20586120",
+      "sn": "14822"
+    },
+    {
+      "date": "07 September 2026",
+      "title": "Missing",
+      "chapter": "38 - Water / Waste",
+      "part_name": "Lever Assy - Waste Drain Valve",
+      "pn": "9632500-7001",
+      "sn": "2361"
+    },
+    {
+      "date": "01 October 2026",
+      "title": "Fraudulent EASA Form 1",
+      "chapter": "72 - TURBINE/TURBOPROP ENGINE",
+      "part_name": "Cowl, Nose, Fully Equipped",
+      "pn": "SJ30820",
+      "sn": "SB/RR/T700/1402"
+    },
+    {
+      "date": "05 October 2026",
+      "title": "Missing",
+      "chapter": "33 - Lights",
+      "part_name": "Ballast Unit - 30W - Long",
+      "pn": "4197-20-04",
+      "sn": "187366"
+    },
+    {
+      "date": "13 October 2026",
+      "title": "Stolen",
+      "chapter": "35 - Oxygen",
+      "part_name": "PORTABLE LIGHTWEIGHT OXYGEN CYLINDER",
+      "pn": "AV2014589",
+      "sn": "A623BC014"
+    },
+    {
+      "date": "13 October 2026",
+      "title": "Stolen",
+      "chapter": "35 - Oxygen",
+      "part_name": "PORTABLE LIGHTWEIGHT OXYGEN CYLINDER PORTABLE LIGHTWEIGHT OXYGEN CYLINDER",
+      "pn": "AV2014589",
+      "sn": "A62B20017"
+    },
+    {
+      "date": "13 October 2026",
+      "title": "Stolen",
+      "chapter": "35 - Oxygen",
+      "part_name": "PORTABLE LIGHTWEIGHT OXYGEN CYLINDER",
+      "pn": "AV2014589",
+      "sn": "A623B6017"
+    },
+    {
+      "date": "16 October 2026",
+      "title": "Missing",
+      "chapter": "33 - Lights",
+      "part_name": "Light Assy - Runway Turnoff",
+      "pn": "8000281Y00",
+      "sn": "100247"
+    },
+    {
+      "date": "04/08/2023",
+      "title": "AOG Technics - Falsified EASA Form 1s / FAA 8130-3s",
+      "chapter": "Various",
+      "part_name": "Various",
+      "pn": "Various",
+      "sn": "Various"
+    },
+    {
+      "date": "13/05/2024",
+      "title": "Falsified 8130-3",
+      "chapter": "28",
+      "part_name": "Fuel Quantity Wiring Harness",
+      "pn": "CN1156-501",
+      "sn": "E0064288"
+    },
+    {
+      "date": "03/11/2025",
+      "title": "Missing Parts",
+      "chapter": "",
+      "part_name": "GPS Antenna",
+      "pn": "C1-401-220",
+      "sn": "152282"
+    },
+    {
+      "date": "03/11/2025",
+      "title": "Missing Parts",
+      "chapter": "",
+      "part_name": "Potentiometer",
+      "pn": "M2078-4-502",
+      "sn": "799"
+    },
+    {
+      "date": "03/11/2025",
+      "title": "Missing Parts",
+      "chapter": "",
+      "part_name": "GPS Antenna",
+      "pn": "C1401-460",
+      "sn": "176979"
+    },
+    {
+      "date": "03/11/2025",
+      "title": "Missing Parts",
+      "chapter": "",
+      "part_name": "RMU 850",
+      "pn": "7012100-825",
+      "sn": "1033156"
+    },
+    {
+      "date": "03/11/2025",
+      "title": "Missing Parts",
+      "chapter": "",
+      "part_name": "Pressurisation Control Box",
+      "pn": "25-8NF4417-83A",
+      "sn": "298"
+    }
+  ]
+}
